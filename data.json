@@ -5230,6 +5230,210 @@
         }
       ]
     },
+    "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46": {
+      "level": 8,
+      "explainer": "network-digital-twin",
+      "explainer_text": {
+        "headline": "A live virtual copy of a telecom network tests a change before the real network gets it.",
+        "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
+      },
+      "description": [
+        "Network Digital Twin technology creates a comprehensive virtual replica of physical telecom infrastructure, mirroring real-world conditions in real-time. It ingests continuous data from sensors and network elements to maintain an accurate representation of network state, traffic patterns, and component health. Advanced modeling captures static topology and dynamic behaviors, providing a risk-free environment for simulating proposed changes before production deployment. Machine learning analyzes historical data for predictive maintenance, preventing outages and optimizing traffic routing for maximum throughput and minimal latency.",
+        "This capability is crucial for managing the exponential complexity of modern networks, especially with the demands of 5G and beyond. It enables automated remediation workflows, significantly reducing the mean time to resolution for network incidents. Early deployments by major telecommunications carriers and cloud service providers demonstrate measurable improvements in network reliability and reductions in unplanned downtime.",
+        "The technology aligns with trends toward autonomous network operations, where AI-driven systems handle routine optimization and troubleshooting. As networks densify with edge computing and IoT connectivity expands, the digital twin approach offers a scalable framework for maintaining operational visibility and control, supporting the transition to software-defined networking architectures."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2019-06-30",
+          "event": "Dong, She, Hardjawana and Li submit a paper that uses a digital twin of a 5G mobile edge computing network to train a deep network offline and track changes in the real network. Simulation results show lower energy use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1907.01523v1",
+            "title": "Deep Learning for Hybrid 5G Services in Mobile Edge Computing Systems: Learn from a Digital Twin"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-09-15",
+          "event": "TM Forum Catalyst led by China Mobile with AsiaInfo, Huawei and SI-TECH demonstrates a digital twin network that simulates provisioning, tunes configuration and then applies it to the physical network (sports-broadcast SLA scenario).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/enabling-new-data-driven-5g-services-through-a-digital-network-twin/",
+            "title": "Enabling new data-driven 5G services through a digital network twin"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-05-15",
+          "event": "China Mobile Henan and Zhejiang apply a digital twin network in their core networks, and China Mobile Guangdong with Huawei builds a vehicle-service twin, in a TM Forum Catalyst with Vodafone, ZTE and others.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/digital-twin-network-operations-can-ease-the-burden-of-oam-in-the-5g-era/",
+            "title": "Digital twin network operations can ease the burden of OAM in the 5G era"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-11-10",
+          "event": "China Mobile Fujian and ZTE deploy a service-container-level digital twin network across all of Fujian province, covering more than 10 million subscribers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.zte.com.cn/global/about/news/china-mobile-and-zte-deploy-the-industrys-first-service-container-level-digital-twin-network.html",
+            "title": "China Mobile and ZTE deploy the industry's first service container level digital twin network"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
+        },
+        {
+          "year": 2018,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
+        },
+        {
+          "year": 2020,
+          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+        },
+        {
+          "year": 2021,
+          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
+        },
+        {
+          "year": 2021,
+          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
+    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
+      "level": 8,
+      "explainer": "digital-twin-cities-regions",
+      "explainer_text": {
+        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
+        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
+      },
+      "description": [
+        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
+        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
+        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991",
+          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_twin",
+            "title": "Digital twin"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013-12",
+          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
+            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-03",
+          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
+            "title": "5 things to know about Virtual Singapore"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-01",
+          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
+          "confidence": "low",
+          "source": {
+            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
+            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
     "tech:accessible-tourism-assistants-0df84470-ed7c-490d-b4b0-d6632cf43c8f": {
       "level": 7,
       "explainer": "accessible-tourism-assistants",
@@ -5795,6 +5999,50 @@
         }
       ]
     },
+    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
+      "level": 8,
+      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
+      "explainer_text": {
+        "headline": "The traffic signal holds its green for a bus that is still on the way.",
+        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
+      },
+      "description": [
+        "AI transit signal priority and adaptive signal systems analyze real-time vehicle telemetry, computer-vision intersection counts, and transit schedules to extend or trigger green lights for buses, trams, and emergency fleets while minimizing broader corridor delay.",
+        "Deployed across major metropolitan transit agencies, these systems deliver rapid gains in transit punctuality and emission reductions at far lower cost than new road infrastructure, though upgrading fragmented legacy signal hardware remains a practical hurdle."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2008-10",
+          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://its.berkeley.edu/node/2747",
+            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-07",
+          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
+            "title": "Calif. city launches new smart signal priority system for mass transit"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-07",
+          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
+            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
+          }
+        }
+      ]
+    },
     "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
       "level": 7,
       "explainer": "climate-adaptive-infrastructure",
@@ -6033,6 +6281,73 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-249"
+        }
+      ]
+    },
+    "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
+      "level": 7,
+      "explainer": "digital-twin-water-networks",
+      "explainer_text": {
+        "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
+        "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
+      },
+      "description": [
+        "Digital twin water networks create precise virtual replicas of physical water distribution systems by integrating advanced hydraulic modeling software with real-time data from IoT sensors. These sensors continuously monitor parameters like flow rates, pressure levels, and water quality, feeding information into computational models that mirror the actual network's behavior. This allows operators to visualize system performance and identify anomalies that signal impending failures, such as unusual pressure fluctuations that precede pipe bursts.",
+        "The primary benefit is shifting water utilities from reactive to predictive operational models. Early warning capabilities enable maintenance teams to address issues before they escalate into costly emergencies or service disruptions. Digital twins also facilitate \"what-if\" scenario testing for proposed changes and optimize pressure management, reducing leakage and energy consumption. This data-driven approach supports more efficient resource allocation and infrastructure investment prioritization.",
+        "Several water utilities are deploying these systems, often starting with pilot programs before expanding. Adoption is driven by aging infrastructure, climate variability, and the need for water conservation. As sensor costs decline and computational capabilities improve, digital twin water networks are becoming integral to smart city infrastructure for holistic resource management and sustainability."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1984",
+          "event": "Bargiela's Durham thesis builds an on-line state estimator and leakage detection for water distribution networks, and tests them on simulated 34-node and 25-node networks.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://etheses.durham.ac.uk/id/eprint/7496/",
+            "title": "On-line monitoring of water distribution networks"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1997",
+          "event": "SEDIF and Générale des Eaux put CME phase II into service in the Paris-suburb control centre. It links SCADA to a hydraulic and water-quality simulator, and on-line simulations run in parallel to the real network to detect anomalies. The network serves about 4 million people.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1051/lhb/1999027",
+            "title": "Le centre des mouvements de l'eau (CME), simulateur du comportement hydraulique et qualité du réseau du Syndicat des Eaux d'Ile de France (La Houille Blanche, 1999)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2009",
+          "event": "Global Omnium (Valencia) has used a real-time hydraulic digital twin of its main distribution network in daily operations since 2009. It takes about 20,000 readings a day and forecasts 24 hours ahead.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
+            "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
         }
       ]
     },
@@ -6369,6 +6684,41 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-123"
+        }
+      ]
+    },
+    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
+      "level": 8,
+      "explainer": "tourism-risk-intelligence-platforms",
+      "explainer_text": {
+        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
+        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
+      },
+      "description": [
+        "These platforms integrate geospatial analytics, real-time data aggregation, and predictive modeling to assess travel risks. They combine diverse data streams, including health, climate, and geopolitical information, using machine learning and natural language processing to generate dynamic threat assessments. The systems provide location-specific, real-time risk evaluations, addressing the limitations of traditional, infrequent government advisories.",
+        "Industry players like tour operators, travel management companies, and corporate travel departments use these platforms for proactive risk mitigation, such as rerouting itineraries or triggering evacuation protocols. Travel insurers also leverage them for coverage adjustments, while individual travelers can make more informed decisions. Early adoption has shown value in managing complex itineraries and responding to crises, with a trend towards personalized risk assessments based on traveler profiles.",
+        "As the technology matures, integration with mobile connectivity allows for real-time threat notifications, enhancing traveler safety. While prototypes are operational, widespread commercial deployment across all segments of the tourism industry is still developing, indicating a TRL of 7."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-07-19",
+          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US6842737B1/en",
+            "title": "US6842737B1 - Travel information method and associated system"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2001-03-13",
+          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
+            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
+          }
         }
       ]
     },
@@ -6743,172 +7093,6 @@
         }
       ]
     },
-    "tech:ai-transit-signal-priority-adaptive-countdowns-373412af-46bf-49de-8f05-44ef5e7bd30a": {
-      "level": 8,
-      "explainer": "ai-transit-signal-priority-adaptive-countdowns",
-      "explainer_text": {
-        "headline": "The traffic signal holds its green for a bus that is still on the way.",
-        "caption": "With signal countdowns broadcast alongside, these systems can cut transit travel times by 10–25% and make schedules more reliable."
-      },
-      "description": [
-        "AI transit signal priority and adaptive signal systems analyze real-time vehicle telemetry, computer-vision intersection counts, and transit schedules to extend or trigger green lights for buses, trams, and emergency fleets while minimizing broader corridor delay.",
-        "Deployed across major metropolitan transit agencies, these systems deliver rapid gains in transit punctuality and emission reductions at far lower cost than new road infrastructure, though upgrading fragmented legacy signal hardware remains a practical hurdle."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2008-10",
-          "event": "California PATH reported field tests of a prototype Adaptive TSP system that predicts bus arrival times at intersections from AVL data and requests signal priority.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://its.berkeley.edu/node/2747",
-            "title": "Toward Deployment of Adaptive Transit Signal Priority Systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-07",
-          "event": "The City of Arcadia, California and Connected Signals launched cloud-based, AI-predictive transit signal priority for city buses on fixed routes, using existing cellular and bus hardware. The project began in 2018-06 with LA Metro Net Toll grant funding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.metro-magazine.com/technology/news/734780/calif-city-launches-new-smart-signal-priority-system-for-mass-transit",
-            "title": "Calif. city launches new smart signal priority system for mass transit"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-07",
-          "event": "TriMet awarded the Division Transit Project to LYT. LYT's cloud-based AI and machine-learning TSP was installed at 58 intersections, and the corridor opened to passengers on 2022-09-18.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://lyt.ai/blog/trimet-deploys-lyt-intelligent-transit-signal-priority-software-in-portland-area-for-improved-bus-and-traffic-flow",
-            "title": "TriMet Deploys LYT Intelligent Transit Signal Priority Software in Portland Area for Improved Bus and Traffic Flow"
-          }
-        }
-      ]
-    },
-    "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f": {
-      "level": 8,
-      "explainer": "tourism-risk-intelligence-platforms",
-      "explainer_text": {
-        "headline": "Health, climate and geopolitical data become a live risk assessment for each location.",
-        "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
-      },
-      "description": [
-        "These platforms integrate geospatial analytics, real-time data aggregation, and predictive modeling to assess travel risks. They combine diverse data streams, including health, climate, and geopolitical information, using machine learning and natural language processing to generate dynamic threat assessments. The systems provide location-specific, real-time risk evaluations, addressing the limitations of traditional, infrequent government advisories.",
-        "Industry players like tour operators, travel management companies, and corporate travel departments use these platforms for proactive risk mitigation, such as rerouting itineraries or triggering evacuation protocols. Travel insurers also leverage them for coverage adjustments, while individual travelers can make more informed decisions. Early adoption has shown value in managing complex itineraries and responding to crises, with a trend towards personalized risk assessments based on traveler profiles.",
-        "As the technology matures, integration with mobile connectivity allows for real-time threat notifications, enhancing traveler safety. While prototypes are operational, widespread commercial deployment across all segments of the tourism industry is still developing, indicating a TRL of 7."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2000-07-19",
-          "event": "iJET Travel Intelligence filed US patent application 09/619,245 for a system that collects outside data, filters it for travel relevance, applies rules tied to each traveler's profile and delivers reports. It was granted as US 6,842,737 in January 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US6842737B1/en",
-            "title": "US6842737B1 - Travel information method and associated system"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2001-03-13",
-          "event": "iJET Travel Intelligence signed Prudential Securities as its first corporate customer, covering 14,000 employees. It launched WorldcuePRO on 2001-04-04 with Worldspan as the other launch customer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://newsoutlines.blogspot.com/2001/03/ijet-will-provide-travel-intelligence.html",
-            "title": "iJET Will Provide Travel Intelligence Services to Prudential Securities"
-          }
-        }
-      ]
-    },
-    "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca": {
-      "level": 7,
-      "explainer": "machine-learning-weather-forecasting",
-      "explainer_text": {
-        "headline": "A model that learned from past weather makes the forecast, instead of solving physics equations.",
-        "caption": "Forecasts can arrive much sooner, though rare extreme events stay hard because there is little data to learn them from."
-      },
-      "description": [
-        "Machine learning weather forecasting uses AI models trained on historical weather data, satellite imagery, radar data and atmospheric measurements. These systems learn patterns directly from data rather than solving physics equations, as numerical weather prediction does. The models process data from satellites, weather stations and IoT devices. They integrate and analyse diverse datasets rapidly, combining real-time observations with historical patterns. They can also identify relationships that physical models might miss.",
-        "Machine learning forecasts are produced much faster than those of traditional models. This addresses the computational intensity of traditional forecasting. Forecasts from these models are faster and often more accurate than physics-based methods. Machine learning forecasting can also improve the prediction of severe weather and extreme events. Applications include urban planning, agriculture, disaster preparedness and renewable energy forecasting.",
-        "As of December 2025, the technology is at TRL 7 and is deployed by major weather services. Google (GraphCast), NVIDIA and weather services are developing machine learning forecasting systems. Studies in 2025 showed competitive or superior performance to traditional models for certain applications. Challenges remain: explainability, rare extreme events with limited training data, integration with traditional systems, and reliability."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1969",
-          "event": "Edward Lorenz introduced analog forecasting: the time evolution of the atmosphere is predicted from matching states in a historical record of data. This is the first statement of the principle of forecasting the weather from past data instead of from physics equations.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ar5iv.arxiv.org/html/1412.3831",
-            "title": "Analog Forecasting with Dynamics-Adapted Kernels"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2018-10",
-          "event": "Dueben and Bauer (ECMWF) published a toy neural-network global weather model, identifying design choices for ML weather forecast systems.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://gmd.copernicus.org/articles/11/3999/2018/gmd-11-3999-2018.html",
-            "title": "Challenges and design choices for global weather and climate models based on machine learning"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2022-02-22",
-          "event": "NVIDIA, Caltech and partners posted FourCastNet, a global 0.25° ML weather model tested against ECMWF IFS forecasts. It matches IFS accuracy at short lead times and is orders of magnitude faster.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2202.11214v1",
-            "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2023-07-19",
-          "event": "ECMWF scientists ran Pangu-Weather from the same initial conditions as the IFS and compared the two in an operational-like setting, verified against operational analysis and observations. They found comparable skill.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2307.10128",
-            "title": "The rise of data-driven weather forecasting"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2023-09-06",
-          "event": "ECMWF began running three complete ML global forecast systems (FourCastNet, Pangu-Weather, GraphCast) every day from its own initial conditions. It published the 10-day forecasts and verification charts on its public charts pages and released the ai-models plugins.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ecmwf.int/node/28858",
-            "title": "How AI models are transforming weather forecasting: a showcase of data-driven systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2024-02",
-          "event": "ECMWF ran its AIFS in experimental real-time mode, with output openly available to Member States and the public. Archive data exist from February 2024.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ecmwf.int/en/forecasts/dataset/aifs-machine-learning-data",
-            "title": "AIFS machine learning data"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Big data and artificial intelligence are producing ultra-accurate forecasts that will make it feasible to integrate much more renewable energy into the grid.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Wind and Solar Power",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2014-010"
-        }
-      ]
-    },
     "tech:pix-instant-payment-system-4564e666-1199-4ea1-9de4-e637cf1bb48b": {
       "level": 9,
       "explainer": "pix-instant-payment-system",
@@ -7026,6 +7210,93 @@
         }
       ]
     },
+    "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca": {
+      "level": 7,
+      "explainer": "machine-learning-weather-forecasting",
+      "explainer_text": {
+        "headline": "A model that learned from past weather makes the forecast, instead of solving physics equations.",
+        "caption": "Forecasts can arrive much sooner, though rare extreme events stay hard because there is little data to learn them from."
+      },
+      "description": [
+        "Machine learning weather forecasting uses AI models trained on historical weather data, satellite imagery, radar data and atmospheric measurements. These systems learn patterns directly from data rather than solving physics equations, as numerical weather prediction does. The models process data from satellites, weather stations and IoT devices. They integrate and analyse diverse datasets rapidly, combining real-time observations with historical patterns. They can also identify relationships that physical models might miss.",
+        "Machine learning forecasts are produced much faster than those of traditional models. This addresses the computational intensity of traditional forecasting. Forecasts from these models are faster and often more accurate than physics-based methods. Machine learning forecasting can also improve the prediction of severe weather and extreme events. Applications include urban planning, agriculture, disaster preparedness and renewable energy forecasting.",
+        "As of December 2025, the technology is at TRL 7 and is deployed by major weather services. Google (GraphCast), NVIDIA and weather services are developing machine learning forecasting systems. Studies in 2025 showed competitive or superior performance to traditional models for certain applications. Challenges remain: explainability, rare extreme events with limited training data, integration with traditional systems, and reliability."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1969",
+          "event": "Edward Lorenz introduced analog forecasting: the time evolution of the atmosphere is predicted from matching states in a historical record of data. This is the first statement of the principle of forecasting the weather from past data instead of from physics equations.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ar5iv.arxiv.org/html/1412.3831",
+            "title": "Analog Forecasting with Dynamics-Adapted Kernels"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2018-10",
+          "event": "Dueben and Bauer (ECMWF) published a toy neural-network global weather model, identifying design choices for ML weather forecast systems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://gmd.copernicus.org/articles/11/3999/2018/gmd-11-3999-2018.html",
+            "title": "Challenges and design choices for global weather and climate models based on machine learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2022-02-22",
+          "event": "NVIDIA, Caltech and partners posted FourCastNet, a global 0.25° ML weather model tested against ECMWF IFS forecasts. It matches IFS accuracy at short lead times and is orders of magnitude faster.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2202.11214v1",
+            "title": "FourCastNet: A Global Data-driven High-resolution Weather Model using Adaptive Fourier Neural Operators"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2023-07-19",
+          "event": "ECMWF scientists ran Pangu-Weather from the same initial conditions as the IFS and compared the two in an operational-like setting, verified against operational analysis and observations. They found comparable skill.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2307.10128",
+            "title": "The rise of data-driven weather forecasting"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-09-06",
+          "event": "ECMWF began running three complete ML global forecast systems (FourCastNet, Pangu-Weather, GraphCast) every day from its own initial conditions. It published the 10-day forecasts and verification charts on its public charts pages and released the ai-models plugins.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ecmwf.int/node/28858",
+            "title": "How AI models are transforming weather forecasting: a showcase of data-driven systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-02",
+          "event": "ECMWF ran its AIFS in experimental real-time mode, with output openly available to Member States and the public. Archive data exist from February 2024.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ecmwf.int/en/forecasts/dataset/aifs-machine-learning-data",
+            "title": "AIFS machine learning data"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Big data and artificial intelligence are producing ultra-accurate forecasts that will make it feasible to integrate much more renewable energy into the grid.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Wind and Solar Power",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2014-010"
+        }
+      ]
+    },
     "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
       "level": 9,
       "explainer": "digital-government-services",
@@ -7092,73 +7363,6 @@
         }
       ]
     },
-    "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
-      "level": 7,
-      "explainer": "digital-twin-water-networks",
-      "explainer_text": {
-        "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
-        "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
-      },
-      "description": [
-        "Digital twin water networks create precise virtual replicas of physical water distribution systems by integrating advanced hydraulic modeling software with real-time data from IoT sensors. These sensors continuously monitor parameters like flow rates, pressure levels, and water quality, feeding information into computational models that mirror the actual network's behavior. This allows operators to visualize system performance and identify anomalies that signal impending failures, such as unusual pressure fluctuations that precede pipe bursts.",
-        "The primary benefit is shifting water utilities from reactive to predictive operational models. Early warning capabilities enable maintenance teams to address issues before they escalate into costly emergencies or service disruptions. Digital twins also facilitate \"what-if\" scenario testing for proposed changes and optimize pressure management, reducing leakage and energy consumption. This data-driven approach supports more efficient resource allocation and infrastructure investment prioritization.",
-        "Several water utilities are deploying these systems, often starting with pilot programs before expanding. Adoption is driven by aging infrastructure, climate variability, and the need for water conservation. As sensor costs decline and computational capabilities improve, digital twin water networks are becoming integral to smart city infrastructure for holistic resource management and sustainability."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1984",
-          "event": "Bargiela's Durham thesis builds an on-line state estimator and leakage detection for water distribution networks, and tests them on simulated 34-node and 25-node networks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://etheses.durham.ac.uk/id/eprint/7496/",
-            "title": "On-line monitoring of water distribution networks"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1997",
-          "event": "SEDIF and Générale des Eaux put CME phase II into service in the Paris-suburb control centre. It links SCADA to a hydraulic and water-quality simulator, and on-line simulations run in parallel to the real network to detect anomalies. The network serves about 4 million people.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1051/lhb/1999027",
-            "title": "Le centre des mouvements de l'eau (CME), simulateur du comportement hydraulique et qualité du réseau du Syndicat des Eaux d'Ile de France (La Houille Blanche, 1999)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "Global Omnium (Valencia) has used a real-time hydraulic digital twin of its main distribution network in daily operations since 2009. It takes about 20,000 readings a day and forecasts 24 hours ahead.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
-            "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
     "tech:smart-city-infrastructure-networks-7f8306b6-6cc1-43e5-9e8e-c902c20eaf1c": {
       "level": 8,
       "explainer": "smart-city-infrastructure-networks",
@@ -7213,210 +7417,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-094"
-        }
-      ]
-    },
-    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
-      "level": 8,
-      "explainer": "digital-twin-cities-regions",
-      "explainer_text": {
-        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
-        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
-      },
-      "description": [
-        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
-        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
-        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1991",
-          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_twin",
-            "title": "Digital twin"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2013-12",
-          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
-            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-03",
-          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
-            "title": "5 things to know about Virtual Singapore"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2021-01",
-          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
-          "confidence": "low",
-          "source": {
-            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
-            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
-        }
-      ]
-    },
-    "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46": {
-      "level": 8,
-      "explainer": "network-digital-twin",
-      "explainer_text": {
-        "headline": "A live virtual copy of a telecom network tests a change before the real network gets it.",
-        "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
-      },
-      "description": [
-        "Network Digital Twin technology creates a comprehensive virtual replica of physical telecom infrastructure, mirroring real-world conditions in real-time. It ingests continuous data from sensors and network elements to maintain an accurate representation of network state, traffic patterns, and component health. Advanced modeling captures static topology and dynamic behaviors, providing a risk-free environment for simulating proposed changes before production deployment. Machine learning analyzes historical data for predictive maintenance, preventing outages and optimizing traffic routing for maximum throughput and minimal latency.",
-        "This capability is crucial for managing the exponential complexity of modern networks, especially with the demands of 5G and beyond. It enables automated remediation workflows, significantly reducing the mean time to resolution for network incidents. Early deployments by major telecommunications carriers and cloud service providers demonstrate measurable improvements in network reliability and reductions in unplanned downtime.",
-        "The technology aligns with trends toward autonomous network operations, where AI-driven systems handle routine optimization and troubleshooting. As networks densify with edge computing and IoT connectivity expands, the digital twin approach offers a scalable framework for maintaining operational visibility and control, supporting the transition to software-defined networking architectures."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2019-06-30",
-          "event": "Dong, She, Hardjawana and Li submit a paper that uses a digital twin of a 5G mobile edge computing network to train a deep network offline and track changes in the real network. Simulation results show lower energy use.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1907.01523v1",
-            "title": "Deep Learning for Hybrid 5G Services in Mobile Edge Computing Systems: Learn from a Digital Twin"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2021-09-15",
-          "event": "TM Forum Catalyst led by China Mobile with AsiaInfo, Huawei and SI-TECH demonstrates a digital twin network that simulates provisioning, tunes configuration and then applies it to the physical network (sports-broadcast SLA scenario).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/enabling-new-data-driven-5g-services-through-a-digital-network-twin/",
-            "title": "Enabling new data-driven 5G services through a digital network twin"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2023-05-15",
-          "event": "China Mobile Henan and Zhejiang apply a digital twin network in their core networks, and China Mobile Guangdong with Huawei builds a vehicle-service twin, in a TM Forum Catalyst with Vodafone, ZTE and others.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/digital-twin-network-operations-can-ease-the-burden-of-oam-in-the-5g-era/",
-            "title": "Digital twin network operations can ease the burden of OAM in the 5G era"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-11-10",
-          "event": "China Mobile Fujian and ZTE deploy a service-container-level digital twin network across all of Fujian province, covering more than 10 million subscribers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.zte.com.cn/global/about/news/china-mobile-and-zte-deploy-the-industrys-first-service-container-level-digital-twin-network.html",
-            "title": "China Mobile and ZTE deploy the industry's first service container level digital twin network"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2017,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
-        },
-        {
-          "year": 2018,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
-        },
-        {
-          "year": 2020,
-          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
-        },
-        {
-          "year": 2021,
-          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
-        },
-        {
-          "year": 2021,
-          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
         }
       ]
     }
