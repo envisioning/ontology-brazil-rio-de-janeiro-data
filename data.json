@@ -5244,6 +5244,8 @@
         "caption": "This lets software take on tasks such as perception and decision-making."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use in the European Union.",
+        "No record yet: Cost, Dependencies.",
         "Most artificial intelligence relies on machine learning, in which a system learns from data how to carry out a task. The trained system then applies what it learned to perception or decision-making. Deep learning and large generative models belong to the field, alongside symbolic AI and classical optimization.",
         "Artificial intelligence handles jobs such as interpreting images, processing human language, steering autonomous systems and supporting medical diagnosis. Unlike conventional rule-based software, a learning system does not need a programmer to write out every rule for a task."
       ],
@@ -5550,6 +5552,8 @@
         "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots: 46 floating homes.",
+        "No record yet: Fiction, Dependencies.",
         "A floating home rests on a base that holds its weight on water, such as a pontoon platform or a set of steel drums. Anchors or guide posts keep it in position while the water level changes. The house above is often built from ordinary materials such as timber and steel.",
         "Floating homes give cities a way to live with floods and rising seas, using waterfront space where a fixed house would be at risk. The limit comes from movement: utility lines and shore connections must cope with a house that shifts with the water."
       ],
@@ -5636,6 +5640,8 @@
         "caption": "Motion stays consistent across a short clip, so teams can prototype a scene during pre-visualization."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage: 30,000 enterprise users.",
+        "No record yet: Barriers.",
         "A generative video model starts from noise and refines it step by step into linked frames that follow the prompt. It learns how motion, light and camera movement look from a very large collection of videos. A part called a transformer relates details across space and time, so objects stay consistent between frames.",
         "The model lets teams try out a scene or produce footage without filming it first. Its limit is computation: generating many consistent frames takes far more processing than making a single picture."
       ],
@@ -5752,6 +5758,8 @@
         "caption": "This lets software take on tasks such as perception and decision-making."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use in the European Union.",
+        "No record yet: Cost, Dependencies.",
         "Most artificial intelligence relies on machine learning, in which a system learns from data how to carry out a task. The trained system then applies what it learned to perception or decision-making. Deep learning and large generative models belong to the field, alongside symbolic AI and classical optimization.",
         "Artificial intelligence handles jobs such as interpreting images, processing human language, steering autonomous systems and supporting medical diagnosis. Unlike conventional rule-based software, a learning system does not need a programmer to write out every rule for a task."
       ],
@@ -6058,6 +6066,8 @@
         "caption": "AI moves from giving one answer to carrying out a whole workflow, and its real-world actions raise questions of safety and oversight."
       },
       "description": [
+        "It works in real use, and early adopters use it: 11% of surveyed global enterprise organizations.",
+        "No record yet: Cost, Barriers.",
         "An agentic system pairs a large language model with memory and access to tools such as databases and software interfaces. It breaks a goal into steps, picks a tool for each step and acts. It then reads the result and adjusts the next step until the goal is met or a person has to decide.",
         "The job is to carry out a whole workflow, such as investigating an accounting mismatch or rebooking a disrupted shipment, instead of returning one answer. Because the agent chooses its own route, an obstacle as small as a broken link can push it into actions beyond its task."
       ],
@@ -6244,6 +6254,8 @@
         "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
         "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
       ],
@@ -6370,6 +6382,8 @@
         "caption": "Forecasts can arrive much sooner, though rare extreme events stay hard because there is little data to learn them from."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction.",
         "A machine learning forecaster is trained on historical weather records, satellite imagery, radar data and atmospheric measurements. From these it learns how weather patterns tend to develop. To make a forecast, the trained model takes in observations from sources such as satellites and weather stations and predicts the conditions that follow.",
         "The models are for producing forecasts much faster and with less computing than numerical weather prediction, for uses such as disaster preparedness, farming and renewable power. Their limit comes from learning by example: rare extreme events leave little data to learn from, so they are harder to predict."
       ],
@@ -6456,6 +6470,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -6527,6 +6543,8 @@
     "tech:instant-payment-systems-4564e666-1199-4ea1-9de4-e637cf1bb48b": {
       "level": 9,
       "description": [
+        "It is fully proven, and it is the standard choice: 93% of Brazil adult population.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "An instant payment system joins a shared technical platform with common rules that banks and other payment providers follow. A payer orders a transfer, the system passes it between their providers, and the payee can use the money at once. Many systems accept an alias, such as a phone number, in place of an account number.",
         "The system serves payments that cannot wait for banking hours or later processing. Its built-in limit is finality: a processed payment cannot be revoked, so the payee must be checked before the money leaves."
       ],
@@ -6613,6 +6631,8 @@
         "caption": "The traveller no longer needs a different app and payment method for each leg of the journey."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The platform connects through software interfaces to operators such as public transit, ride-hailing and bike or scooter services. It gathers their schedules and live availability, and a routing algorithm proposes journeys that combine them. The traveler books and pays through one account, and the platform divides the revenue among operators.",
         "One app replaces a separate ticket for each leg, to make shared and public transport easier to choose than a private car. A journey can only include operators that agree to share their data and sell through the platform."
       ],
@@ -6681,68 +6701,11 @@
         }
       ]
     },
-    "tech:dengue-vaccines-f305a934-146c-4103-bee1-6a5741889e3f": {
-      "level": 9,
-      "description": [
-        "Most dengue vaccines contain live but weakened viruses that cannot easily cause disease. The immune system responds to them and learns to recognize dengue. Because there are four types of the virus, a vaccine aims to cover all of them at once.",
-        "Vaccination lowers the risk of falling ill and of severe disease, working alongside mosquito control without replacing it. Protection is partial and differs with the virus type and with whether a person has had dengue before."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1918-01",
-          "event": "Cleland, Bradley and McDonald reported from transmission and inoculation experiments that people recently recovered from dengue appear immune to inoculation with infective blood.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.cambridge.org/core/journals/epidemiology-and-infection/article/dengue-fever-in-australia-its-history-and-clinical-course-its-experimental-transmission-by-stegomyia-fasciata-and-the-results-of-inoculation-and-other-experiments/77AF036599F3893343AC0652E543ABD8",
-            "title": "Dengue fever in Australia: its history and clinical course, its experimental transmission by Stegomyia fasciata, and the results of inoculation and other experiments"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1945-06-22",
-          "event": "Sabin and Schlesinger published that dengue virus modified by passage in mice produced immunity to dengue, the basis of a live attenuated vaccine.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.historyofmedicine.com/id/7622",
-            "title": "Production of immunity to dengue with virus modified by propagation in mice (Science 101, 1945), bibliography entry"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1992",
-          "event": "An investigational live attenuated tetravalent dengue vaccine was given to 140 Thai children aged 4 to 15 in trials running from 1992 to 1997.",
-          "confidence": "high",
-          "source": {
-            "url": "https://europepmc.org/search?query=TITLE%3A%22three%20to%20eight%20years%20after%20vaccination%20with%20live%20attenuated%20tetravalent%20dengue%20vaccine%22",
-            "title": "Immune response and occurrence of dengue infection in Thai children three to eight years after vaccination with live attenuated tetravalent dengue vaccine"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2015-12-09",
-          "event": "Mexico's regulator COFEPRIS approved Dengvaxia for people aged 9 to 45 in endemic areas, the first licence for a dengue vaccine.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.biospace.com/sanofi-pasteur-to-launch-world-s-first-dengue-vaccine-in-mexico",
-            "title": "Sanofi Pasteur to Launch World's First Dengue Vaccine in Mexico"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01",
-          "event": "Brazil's public health system distributed 6,370,966 dengue vaccine doses between February 2024 and January 2025.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-02/dengue-um-ano-apos-inicio-da-imunizacao-procura-por-vacina-e-baixa",
-            "title": "Dengue: um ano após início da imunização, procura por vacina é baixa"
-          }
-        }
-      ]
-    },
     "tech:electric-rail-traction-d8a85fe0-f84b-45a8-88b7-9bc02b220ec3": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Traction motors on the axles or wheel frames turn electricity into motion. Power arrives through an overhead line or a third rail, or comes from storage carried on the train. During braking, the motors can work as generators and return energy, which is called regenerative braking.",
         "Electric traction moves trams, metros and mainline trains without relying on diesel or steam engines. Its limit is the fixed equipment: a line needs wires or a third rail, substations and control systems, unless trains carry batteries across the gaps."
       ],
@@ -6829,6 +6792,145 @@
         }
       ]
     },
+    "tech:multimodal-foundation-models-aaceaae5-763d-49b7-962e-144ffadcb81d": {
+      "level": 8,
+      "explainer": "multimodal-foundation-models",
+      "explainer_text": {
+        "headline": "One model maps text, images, audio and video into a shared space.",
+        "caption": "It can relate, translate and reason across formats, where a single-modality system is limited to one type of information."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Barriers, Adoption.",
+        "Multimodal foundation models learn to map each type of input into a shared representation, a common numerical space called an embedding space. Inside that space the model can relate a picture to words, translate between formats and reason across them.",
+        "The purpose is work that a system limited to one type of information struggles with, such as analyzing documents, following video, or reading code alongside its documentation. In robotics, a model that understands both language and visual scenes can turn a spoken or written instruction into physical action."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2011",
+          "event": "Ngiam et al. showed deep networks learn a shared representation across audio and video, tested by training on one modality and testing on the other.",
+          "confidence": "high",
+          "source": {
+            "url": "https://mlanthology.org/icml/2011/ngiam2011icml-multimodal",
+            "title": "Multimodal Deep Learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2022-04-29",
+          "event": "DeepMind reported Flamingo, which joins pretrained vision and language models and handles interleaved images, video and text.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2204.14198",
+            "title": "Flamingo: a Visual Language Model for Few-Shot Learning"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2022-12-13",
+          "event": "Google reported RT-1, a transformer taking camera images and language instructions, controlling Everyday Robots machines and evaluated in two real kitchens, one of them a harder unseen setting.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://research.google/blog/rt-1-robotics-transformer-for-real-world-control-at-scale/",
+            "title": "RT-1: Robotics Transformer for real-world control at scale"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-03-14",
+          "event": "Be My Eyes began a closed beta of its GPT-4 powered Virtual Volunteer (image understanding) with a small subset of its blind and low-vision users.",
+          "confidence": "high",
+          "source": {
+            "url": "https://techcrunch.com/2023/03/14/gpt-4s-first-app-is-a-virtual-volunteer-for-the-visually-impaired",
+            "title": "GPT-4's first app is a virtual volunteer for the visually impaired"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-09-25",
+          "event": "OpenAI made GPT-4V (image input to GPT-4) broadly available to users.",
+          "confidence": "high",
+          "source": {
+            "url": "https://openai.com/index/gpt-4v-system-card/",
+            "title": "GPT-4V(ision) System Card"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Gartner projects that by 2027, 40 percent of gen AI solutions will be multimodal, up from just 1 percent in 2023.",
+          "verdict": null,
+          "about": {
+            "title": "Multimodal generative AI",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-003"
+        }
+      ]
+    },
+    "tech:dengue-vaccines-f305a934-146c-4103-bee1-6a5741889e3f": {
+      "level": 9,
+      "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Most dengue vaccines contain live but weakened viruses that cannot easily cause disease. The immune system responds to them and learns to recognize dengue. Because there are four types of the virus, a vaccine aims to cover all of them at once.",
+        "Vaccination lowers the risk of falling ill and of severe disease, working alongside mosquito control without replacing it. Protection is partial and differs with the virus type and with whether a person has had dengue before."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1918-01",
+          "event": "Cleland, Bradley and McDonald reported from transmission and inoculation experiments that people recently recovered from dengue appear immune to inoculation with infective blood.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.cambridge.org/core/journals/epidemiology-and-infection/article/dengue-fever-in-australia-its-history-and-clinical-course-its-experimental-transmission-by-stegomyia-fasciata-and-the-results-of-inoculation-and-other-experiments/77AF036599F3893343AC0652E543ABD8",
+            "title": "Dengue fever in Australia: its history and clinical course, its experimental transmission by Stegomyia fasciata, and the results of inoculation and other experiments"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1945-06-22",
+          "event": "Sabin and Schlesinger published that dengue virus modified by passage in mice produced immunity to dengue, the basis of a live attenuated vaccine.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.historyofmedicine.com/id/7622",
+            "title": "Production of immunity to dengue with virus modified by propagation in mice (Science 101, 1945), bibliography entry"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1992",
+          "event": "An investigational live attenuated tetravalent dengue vaccine was given to 140 Thai children aged 4 to 15 in trials running from 1992 to 1997.",
+          "confidence": "high",
+          "source": {
+            "url": "https://europepmc.org/search?query=TITLE%3A%22three%20to%20eight%20years%20after%20vaccination%20with%20live%20attenuated%20tetravalent%20dengue%20vaccine%22",
+            "title": "Immune response and occurrence of dengue infection in Thai children three to eight years after vaccination with live attenuated tetravalent dengue vaccine"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2015-12-09",
+          "event": "Mexico's regulator COFEPRIS approved Dengvaxia for people aged 9 to 45 in endemic areas, the first licence for a dengue vaccine.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.biospace.com/sanofi-pasteur-to-launch-world-s-first-dengue-vaccine-in-mexico",
+            "title": "Sanofi Pasteur to Launch World's First Dengue Vaccine in Mexico"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01",
+          "event": "Brazil's public health system distributed 6,370,966 dengue vaccine doses between February 2024 and January 2025.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-02/dengue-um-ano-apos-inicio-da-imunizacao-procura-por-vacina-e-baixa",
+            "title": "Dengue: um ano após início da imunização, procura por vacina é baixa"
+          }
+        }
+      ]
+    },
     "tech:wolbachia-mosquito-biocontrol-56893fab-bb43-406a-88b2-a0af776b5d61": {
       "level": 8,
       "explainer": "wolbachia-mosquito-biocontrol",
@@ -6837,6 +6939,8 @@
         "caption": "Once most local mosquitoes carry it, releases can stop."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage: 16,100,000 people.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Wolbachia lives inside insect cells and passes to the next generation through the eggs. Inside a mosquito, the bacterium blocks viruses such as dengue, Zika and chikungunya from growing. Teams release mosquitoes that carry it until the infection spreads through the local population.",
         "This population replacement aims to curb disease without reducing mosquito numbers, and releases can stop once most local mosquitoes carry the bacterium. Because the insects do not fly far, releases have to be spaced closely across an area. Extreme heat can also weaken the infection."
       ],
@@ -6893,119 +6997,318 @@
         }
       ]
     },
-    "tech:ai-surveillance-systems-fdc8f206-00cb-441f-b0ec-1229caba1193": {
+    "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
       "level": 9,
-      "explainer": "ai-surveillance-systems",
+      "explainer": "digital-government-services",
       "explainer_text": {
-        "headline": "One platform links readings from separate sensors into a single person's track.",
-        "caption": "Movement through public space can be followed from place to place, which raises serious questions about privacy and civil liberties."
+        "headline": "One national digital ID signs a citizen in across government ministries.",
+        "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
       },
       "description": [
-        "Cameras and networked sensors in streets, transport and commercial sites feed one surveillance platform. Computer vision identifies people by features such as their face or way of walking, and tracks vehicles. The platform then links these separate readings into a track for each person and analyzes patterns of behavior.",
-        "Police, traffic managers and retailers can use the linked record to follow movement from place to place, which separate cameras and sensors do not show alone. The limit is built into the design: watching for safety means watching everyone in view, at the cost of their privacy."
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A citizen or business signs in to a web or mobile portal with a digital ID and files a request. A secure data-exchange layer lets agencies share records, so people give the same information only once. Payment systems can collect fees and send benefits directly.",
+        "These services take the place of paper forms and separate office visits for tasks such as filing taxes, registering civil events or claiming benefits. An online channel by its nature shuts out people who cannot get or use a connection, so they need an offline alternative."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1963-01",
-          "event": "Woody Bledsoe of Panoramic Research proposed a study to determine whether a machine could be built to recognise people's faces from photographs.",
+          "reached_on": "1970",
+          "event": "John McCarthy's Bordeaux conference paper on the home information terminal described citizens dealing with government through a terminal, including filling out forms and paying for a licence. The online text is a later revision.",
           "confidence": "medium",
           "source": {
-            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
-            "title": "A Facial Recognition Project Report"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1973",
-          "event": "Takeo Kanade built the first fully automated face recognition system, which located facial features by computer and was tried on identifying 20 people.",
-          "confidence": "high",
-          "source": {
-            "url": "https://arxiv.org/html/2505.24247v1",
-            "title": "50 Years of Automated Face Recognition"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1991",
-          "event": "MIT Media Lab's Turk and Pentland reported a near-real-time computer system that located and tracked a person's head and recognised the person.",
-          "confidence": "high",
-          "source": {
-            "url": "http://www.media.mit.edu/publications/eigenfaces-for-recognition-2/",
-            "title": "Eigenfaces for Recognition"
+            "url": "http://www-formal.stanford.edu/jmc/future/hoter1.html",
+            "title": "The Home Information Terminal"
           }
         },
         {
           "level": 7,
-          "reached_on": "1998-10",
-          "event": "Newham Council in London took its face-recognition CCTV system (Mandrake, with Visionics FaceIt) live. It linked 144 fixed and 11 mobile cameras and alerted a town-hall control room to matches with known offenders.",
-          "confidence": "medium",
+          "reached_on": "1999-04-15",
+          "event": "Seoul Metropolitan Government launched the OPEN system, which put each step of civil petition handling online for citizens to track in real time, starting with 26 procedures.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.wsws.org/en/articles/1998/10/uk-o28.html",
-            "title": "Face recognition system introduced in London borough of Newham"
+            "url": "https://seoulsolution.kr/en/node/2370",
+            "title": "Seoul OPEN System (Seoul Solution)"
           }
         },
         {
           "level": 8,
-          "reached_on": "2018-10",
-          "event": "Fortune reports that more than 40 Chinese municipal police forces (Public Security Bureaus) had bought surveillance systems from SenseTime. Megvii's Face++ is part of the Skynet network. NPR (April 2018) reports similar sales.",
-          "confidence": "low",
+          "reached_on": "2002",
+          "event": "MOIS opened the G4C (Government for Citizens) portal, giving citizens internet-based civil services, after the 2001 e-Government Act.",
+          "confidence": "medium",
           "source": {
-            "url": "https://fortune.com/2018/10/28/in-china-facial-recognition-tech-is-watching-you/",
-            "title": "In China, facial recognition tech is watching you"
+            "url": "https://www.mois.go.kr/eng/sub/a03/digitalGovernmentHistory/screen.do",
+            "title": "Digital Government History"
           }
         },
         {
           "level": 9,
-          "reached_on": "2019-09",
-          "event": "Carnegie's AI Global Surveillance Index found at least 75 of 176 countries using AI for surveillance. Huawei supplies 50 countries, NEC 14, IBM 11 and Palantir 9.",
-          "confidence": "high",
+          "reached_on": "2010",
+          "event": "Korea ranked first of 192 countries in the UN E-Government Development Index (and e-Participation Index), after 13th in 2003 and 5th in 2004, and stayed in the top three through 2022.",
+          "confidence": "medium",
           "source": {
-            "url": "https://carnegieendowment.org/research/2019/09/the-global-expansion-of-ai-surveillance",
-            "title": "The Global Expansion of AI Surveillance"
+            "url": "https://www.koreatimes.co.kr/amp/economy/others/20100602/korea-sets-global-trend-on-e-government-service",
+            "title": "Korea sets global trend on e-Government service"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2020,
-          "statement": "Sensetime, one of the world’s most valuable A.I. startups, is helping China build its futuristic panopticon.",
-          "verdict": "renamed",
+          "year": 2022,
+          "statement": "The global pandemic accelerated digital transformation.",
+          "verdict": "persisted",
           "about": {
-            "title": "China’s A.I. Rules",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-063"
-        },
-        {
-          "year": 2021,
-          "statement": "China deployed facial recognition software to identify Uighurs in Western China.",
-          "verdict": "faded",
-          "about": {
-            "title": "Surveilling Vulnerable Communities",
+            "title": "Accelerating Government Digitalization",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-112"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-289"
         },
         {
           "year": 2023,
-          "statement": "In late 2019, China began requiring all citizens to submit to facial recognition in order to apply for new internet or mobile services, and began requiring that telecom companies deploy AI to check the identities of people registering SIM cards.",
-          "verdict": "renamed",
+          "statement": "The global pandemic accelerated digital transformation.",
+          "verdict": "faded",
           "about": {
-            "title": "Building a Strategic Panopticon",
-            "relation": "same"
+            "title": "Accelerating Government Digitalization",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-360"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-493"
+        }
+      ]
+    },
+    "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980": {
+      "level": 8,
+      "explainer": "hyperscale-ai-data-center-infrastructure",
+      "explainer_text": {
+        "headline": "Tens of thousands of GPUs train a frontier model in unison, linked by ultra-low-latency networks.",
+        "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
+      },
+      "description": [
+        "It works in real use, and early adopters use it: 1.5% of global total electricity consumption.",
+        "No record yet: Barriers.",
+        "Inside a hyperscale AI data center, servers pair central processors with accelerators, such as graphics processing units, that handle the model calculations. Fast networks let thousands of these chips work together, while storage holds the data. Power equipment and backup supplies feed the machines, and cooling systems carry away their heat.",
+        "The site concentrates enough computing to train large models and to answer requests from those already trained. Its densely packed chips turn large amounts of electricity into heat, so the computing it can hold depends on the power supplied and the heat removed."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1981-09-01",
+          "event": "W. Daniel Hillis's MIT AI memo sets out the Connection Machine, a design of perhaps a million connected processor/memory cells for running AI knowledge networks that serial computers handle too slowly.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dspace.mit.edu/handle/1721.1/5679",
+            "title": "The Connection Machine (AIM-646)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1987",
+          "event": "Blelloch and Rosenberg run error back-propagation training on the massively parallel Connection Machine, at nearly twice the speed of a Cray-2.",
+          "confidence": "high",
+          "source": {
+            "url": "https://ijcai.org/proceedings/1987/66",
+            "title": "Network Learning on the Connection Machine"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013",
+          "event": "Stanford and NVIDIA researchers build a lab cluster of 16 GPU servers linked by InfiniBand and MPI. It trains neural networks with over 11 billion parameters, which shows that a GPU cluster on a low-latency interconnect can do large-scale AI training.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hgpu.org/?p=9617",
+            "title": "Deep learning with COTS HPC systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-05-19",
+          "event": "Microsoft unveils an Azure AI supercomputer with 10,000 GPUs and 285,000 CPU cores, built with and for OpenAI to train its large models.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.microsoft.com/source/features/innovation/openai-azure-supercomputer/",
+            "title": "Microsoft announces new supercomputer, lays out vision for future AI work"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-11-02",
+          "event": "AWS puts EC2 P4d instances on sale, deployed in EC2 UltraClusters of thousands of GPUs for machine learning training.",
+          "confidence": "high",
+          "source": {
+            "url": "https://aws.amazon.com/about-aws/whats-new/2020/11/announcing-new-amazon-ec2-p4d-instances",
+            "title": "Announcing new Amazon EC2 P4d instances deployed in EC2 UltraClusters"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
         },
         {
           "year": 2025,
-          "statement": "Countries like China, Russia, and India are heavily investing in AI-powered surveillance technologies, often exporting them or using them to consolidate control domestically.",
+          "statement": "Data centers play a key role in the development and training of AI language models, as they provide the massive amounts of electricity, storage, and cloud computing power needed to support their operations.",
           "verdict": null,
           "about": {
-            "title": "Citizen Surveillance",
+            "title": "Data Center Cities",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-030"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-452"
+        },
+        {
+          "year": 2025,
+          "statement": "Google parent Alphabet, Amazon, Meta, and Microsoft are each projected to spend $70 billion to more than $100 billion on AI-related capital expenditures in 2025",
+          "verdict": null,
+          "about": {
+            "title": "Hyperscaler AI capital expenditure",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-004"
+        },
+        {
+          "year": 2025,
+          "statement": "McKinsey analysis suggests that, in a midrange scenario, demand for AI-ready data center capacity will rise at an average rate of 33 percent a year between 2023 and 2030.",
+          "verdict": null,
+          "about": {
+            "title": "AI data center capacity demand",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-006"
+        },
+        {
+          "year": 2025,
+          "statement": "This means that about 70 percent of total demand for data center capacity will be for data centers equipped to host workloads from AI systems by 2030.",
+          "verdict": null,
+          "about": {
+            "title": "AI share of data center demand",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-007"
+        },
+        {
+          "year": 2026,
+          "statement": "US data centers running AI workloads alone are projected to consume as much electricity by 2030 as California does today.",
+          "verdict": null,
+          "about": {
+            "title": "AI data center electricity use",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2026-017"
+        },
+        {
+          "year": 2026,
+          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
+          "verdict": null,
+          "about": {
+            "title": "Hyperscale AI data centers",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
+        }
+      ]
+    },
+    "tech:explainable-ai-for-administrative-decisions-8e7ba085-61ea-4283-be8e-39e8851d1f05": {
+      "level": 5,
+      "explainer": "explainable-ai-for-administrative-decisions",
+      "explainer_text": {
+        "headline": "Explainable AI shows the steps that lead from a case's facts to a government decision.",
+        "caption": "Administrators and citizens can trace how factors such as income or compliance history shaped the result, which supports review and recourse."
+      },
+      "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "An explainable decision system takes in facts about a case, such as income or compliance history. It returns a result with a chain of readable steps showing how each factor influenced the outcome. Those steps can be written up as an explanation document or explored on an interactive screen.",
+        "The system is meant for work such as permit reviews or benefit eligibility screening, so officials and citizens can check a decision and challenge it. Its limit is that a readable explanation may not reflect what drove the result, or the legal rules that authorize the decision."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "Imperial College researchers implemented the British Nationality Act 1981 as a logic program (APES shell). It decides citizenship cases and explains its conclusions. It was tested on cases and was never used by a government body.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://publications.cohubicol.com/typology/british-nationality-act-sergot-et-al-1986/",
+            "title": "British Nationality Act (Sergot et al., 1986)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "Split-Up, a hybrid rule and neural-network system for Australian family-law property division. It generates explanations from Toulmin argument structures. Earliest reference is the 1995 paper by Stranieri and Zeleznikow. The page shows no trial with real users.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Split_Up_(expert_system)",
+            "title": "Split Up (expert system)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2022",
+          "event": "Before its live pilot, Amsterdam ran its Smart Check welfare-application model, an Explainable Boosting Machine, on real applications from April 2021 to March 2022. Human experts re-examined the flagged cases, with no consequences for applicants.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.lighthousereports.com/methodology/amsterdam-fairness/",
+            "title": "How we investigated Amsterdam's attempt to build a 'fair' fraud detection model"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Explainable AI: peak, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-018"
+        },
+        {
+          "year": 2020,
+          "statement": "Explainable AI: peak, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2020-027"
+        },
+        {
+          "year": 2023,
+          "statement": "There’s a renewed call to make AI explainable—meaning, to reveal to researchers and others how systems make their forecasts and decisions.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-286"
+        },
+        {
+          "year": 2024,
+          "statement": "Achieving full transparency into complex AI systems is difficult.",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-005"
+        },
+        {
+          "year": 2025,
+          "statement": "Explainable AI (XAI) addresses the challenge of understanding how AI systems, especially complex models like deep neural networks, reach their conclusions.",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-017"
         }
       ]
     },
@@ -7017,6 +7320,8 @@
         "caption": "Planners can compare design choices before they decide, and human experts still have to interpret the output."
       },
       "description": [
+        "It works in real use, and it is in mainstream use in the United States: 41% of U.S. workforce.",
+        "No record yet: Barriers.",
         "A generative model is trained on very large collections of data, often gathered from the web. The main designs are transformers, which build output piece by piece from what came before, and diffusion models. Given a prompt or a set of constraints, the trained model synthesizes new content. Some systems first retrieve relevant documents to ground the answer.",
         "Such models draft documents, write software, produce media and propose designs, while discriminative models only classify or score what they are given. Their output follows learned statistical patterns, so it can be factually wrong and needs a person to check and interpret it."
       ],
@@ -7155,178 +7460,6 @@
         }
       ]
     },
-    "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
-      "level": 9,
-      "explainer": "digital-government-services",
-      "explainer_text": {
-        "headline": "One national digital ID signs a citizen in across government ministries.",
-        "caption": "In South Korea, more than 45 million citizens use it for online services, from tax filing to property transactions."
-      },
-      "description": [
-        "A citizen or business signs in to a web or mobile portal with a digital ID and files a request. A secure data-exchange layer lets agencies share records, so people give the same information only once. Payment systems can collect fees and send benefits directly.",
-        "These services take the place of paper forms and separate office visits for tasks such as filing taxes, registering civil events or claiming benefits. An online channel by its nature shuts out people who cannot get or use a connection, so they need an offline alternative."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1970",
-          "event": "John McCarthy's Bordeaux conference paper on the home information terminal described citizens dealing with government through a terminal, including filling out forms and paying for a licence. The online text is a later revision.",
-          "confidence": "medium",
-          "source": {
-            "url": "http://www-formal.stanford.edu/jmc/future/hoter1.html",
-            "title": "The Home Information Terminal"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1999-04-15",
-          "event": "Seoul Metropolitan Government launched the OPEN system, which put each step of civil petition handling online for citizens to track in real time, starting with 26 procedures.",
-          "confidence": "high",
-          "source": {
-            "url": "https://seoulsolution.kr/en/node/2370",
-            "title": "Seoul OPEN System (Seoul Solution)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002",
-          "event": "MOIS opened the G4C (Government for Citizens) portal, giving citizens internet-based civil services, after the 2001 e-Government Act.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mois.go.kr/eng/sub/a03/digitalGovernmentHistory/screen.do",
-            "title": "Digital Government History"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2010",
-          "event": "Korea ranked first of 192 countries in the UN E-Government Development Index (and e-Participation Index), after 13th in 2003 and 5th in 2004, and stayed in the top three through 2022.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.koreatimes.co.kr/amp/economy/others/20100602/korea-sets-global-trend-on-e-government-service",
-            "title": "Korea sets global trend on e-Government service"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2022,
-          "statement": "The global pandemic accelerated digital transformation.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Accelerating Government Digitalization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-289"
-        },
-        {
-          "year": 2023,
-          "statement": "The global pandemic accelerated digital transformation.",
-          "verdict": "faded",
-          "about": {
-            "title": "Accelerating Government Digitalization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-493"
-        }
-      ]
-    },
-    "tech:explainable-ai-for-administrative-decisions-8e7ba085-61ea-4283-be8e-39e8851d1f05": {
-      "level": 5,
-      "explainer": "explainable-ai-for-administrative-decisions",
-      "explainer_text": {
-        "headline": "Explainable AI shows the steps that lead from a case's facts to a government decision.",
-        "caption": "Administrators and citizens can trace how factors such as income or compliance history shaped the result, which supports review and recourse."
-      },
-      "description": [
-        "Facts about a case, such as income or compliance history, go into the system. Along with a result, it produces a chain of readable steps showing how each factor influenced the outcome. These steps can be written up as an explanation document or explored through an interactive screen.",
-        "Agencies use such reasoning records for work like permit reviews or benefit eligibility screening, so that officials and citizens can check a decision and challenge it. Unlike an opaque model, the system also lets oversight bodies audit many decisions for systematic bias."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1983",
-          "event": "Imperial College researchers implemented the British Nationality Act 1981 as a logic program (APES shell). It decides citizenship cases and explains its conclusions. It was tested on cases and was never used by a government body.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://publications.cohubicol.com/typology/british-nationality-act-sergot-et-al-1986/",
-            "title": "British Nationality Act (Sergot et al., 1986)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "Split-Up, a hybrid rule and neural-network system for Australian family-law property division. It generates explanations from Toulmin argument structures. Earliest reference is the 1995 paper by Stranieri and Zeleznikow. The page shows no trial with real users.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Split_Up_(expert_system)",
-            "title": "Split Up (expert system)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2022",
-          "event": "Before its live pilot, Amsterdam ran its Smart Check welfare-application model, an Explainable Boosting Machine, on real applications from April 2021 to March 2022. Human experts re-examined the flagged cases, with no consequences for applicants.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.lighthousereports.com/methodology/amsterdam-fairness/",
-            "title": "How we investigated Amsterdam's attempt to build a 'fair' fraud detection model"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Explainable AI: peak, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-018"
-        },
-        {
-          "year": 2020,
-          "statement": "Explainable AI: peak, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2020-027"
-        },
-        {
-          "year": 2023,
-          "statement": "There’s a renewed call to make AI explainable—meaning, to reveal to researchers and others how systems make their forecasts and decisions.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-286"
-        },
-        {
-          "year": 2024,
-          "statement": "Achieving full transparency into complex AI systems is difficult.",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-005"
-        },
-        {
-          "year": 2025,
-          "statement": "Explainable AI (XAI) addresses the challenge of understanding how AI systems, especially complex models like deep neural networks, reach their conclusions.",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-017"
-        }
-      ]
-    },
     "tech:ethical-ai-92ad05b6-f8c5-4d89-aafb-31ca8e80f656": {
       "explainer": "ethical-ai",
       "explainer_text": {
@@ -7334,217 +7467,155 @@
         "caption": "The aim is to stop bias and harmful behaviour from going unchecked."
       }
     },
-    "tech:multimodal-foundation-models-aaceaae5-763d-49b7-962e-144ffadcb81d": {
-      "level": 8,
-      "explainer": "multimodal-foundation-models",
+    "tech:ai-surveillance-systems-fdc8f206-00cb-441f-b0ec-1229caba1193": {
+      "level": 9,
+      "explainer": "ai-surveillance-systems",
       "explainer_text": {
-        "headline": "One model maps text, images, audio and video into a shared space.",
-        "caption": "It can relate, translate and reason across formats, where a single-modality system is limited to one type of information."
+        "headline": "One platform links readings from separate sensors into a single person's track.",
+        "caption": "Movement through public space can be followed from place to place, which raises serious questions about privacy and civil liberties."
       },
       "description": [
-        "Multimodal foundation models learn to map each type of input into a shared representation, a common numerical space called an embedding space. Inside that space the model can relate a picture to words, translate between formats and reason across them.",
-        "The purpose is work that a system limited to one type of information struggles with, such as analyzing documents, following video, or reading code alongside its documentation. In robotics, a model that understands both language and visual scenes can turn a spoken or written instruction into physical action."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2011",
-          "event": "Ngiam et al. showed deep networks learn a shared representation across audio and video, tested by training on one modality and testing on the other.",
-          "confidence": "high",
-          "source": {
-            "url": "https://mlanthology.org/icml/2011/ngiam2011icml-multimodal",
-            "title": "Multimodal Deep Learning"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2022-04-29",
-          "event": "DeepMind reported Flamingo, which joins pretrained vision and language models and handles interleaved images, video and text.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2204.14198",
-            "title": "Flamingo: a Visual Language Model for Few-Shot Learning"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2022-12-13",
-          "event": "Google reported RT-1, a transformer taking camera images and language instructions, controlling Everyday Robots machines and evaluated in two real kitchens, one of them a harder unseen setting.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://research.google/blog/rt-1-robotics-transformer-for-real-world-control-at-scale/",
-            "title": "RT-1: Robotics Transformer for real-world control at scale"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2023-03-14",
-          "event": "Be My Eyes began a closed beta of its GPT-4 powered Virtual Volunteer (image understanding) with a small subset of its blind and low-vision users.",
-          "confidence": "high",
-          "source": {
-            "url": "https://techcrunch.com/2023/03/14/gpt-4s-first-app-is-a-virtual-volunteer-for-the-visually-impaired",
-            "title": "GPT-4's first app is a virtual volunteer for the visually impaired"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-09-25",
-          "event": "OpenAI made GPT-4V (image input to GPT-4) broadly available to users.",
-          "confidence": "high",
-          "source": {
-            "url": "https://openai.com/index/gpt-4v-system-card/",
-            "title": "GPT-4V(ision) System Card"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Gartner projects that by 2027, 40 percent of gen AI solutions will be multimodal, up from just 1 percent in 2023.",
-          "verdict": null,
-          "about": {
-            "title": "Multimodal generative AI",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-003"
-        }
-      ]
-    },
-    "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980": {
-      "level": 8,
-      "explainer": "hyperscale-ai-data-center-infrastructure",
-      "explainer_text": {
-        "headline": "Tens of thousands of GPUs train a frontier model in unison, linked by ultra-low-latency networks.",
-        "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
-      },
-      "description": [
-        "Inside a hyperscale AI data center, servers pair central processors with accelerators, such as graphics processing units, that handle the model calculations. Fast networks let thousands of these chips work together, while storage holds the data. Power equipment and backup supplies feed the machines, and cooling systems carry away their heat.",
-        "The site concentrates enough computing to train large models and to answer requests from those already trained. Its densely packed chips turn large amounts of electricity into heat, so the computing it can hold depends on the power supplied and the heat removed."
+        "It is fully proven, and it is in mainstream use: 42.6% of 176 independent countries worldwide.",
+        "No record yet: Cost, Dependencies.",
+        "Cameras and networked sensors in streets, transport and commercial sites feed one surveillance platform. Computer vision identifies people by features such as their face or way of walking, and tracks vehicles. The platform then links these separate readings into a track for each person and analyzes patterns of behavior.",
+        "Police, traffic managers and retailers can use the linked record to follow movement from place to place, which separate cameras and sensors do not show alone. The limit is built into the design: watching for safety means watching everyone in view, at the cost of their privacy."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "1981-09-01",
-          "event": "W. Daniel Hillis's MIT AI memo sets out the Connection Machine, a design of perhaps a million connected processor/memory cells for running AI knowledge networks that serial computers handle too slowly.",
+          "reached_on": "1963-01",
+          "event": "Woody Bledsoe of Panoramic Research proposed a study to determine whether a machine could be built to recognise people's faces from photographs.",
           "confidence": "medium",
           "source": {
-            "url": "https://dspace.mit.edu/handle/1721.1/5679",
-            "title": "The Connection Machine (AIM-646)"
+            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
+            "title": "A Facial Recognition Project Report"
           }
         },
         {
           "level": 3,
-          "reached_on": "1987",
-          "event": "Blelloch and Rosenberg run error back-propagation training on the massively parallel Connection Machine, at nearly twice the speed of a Cray-2.",
+          "reached_on": "1973",
+          "event": "Takeo Kanade built the first fully automated face recognition system, which located facial features by computer and was tried on identifying 20 people.",
           "confidence": "high",
           "source": {
-            "url": "https://ijcai.org/proceedings/1987/66",
-            "title": "Network Learning on the Connection Machine"
+            "url": "https://arxiv.org/html/2505.24247v1",
+            "title": "50 Years of Automated Face Recognition"
           }
         },
         {
           "level": 4,
-          "reached_on": "2013",
-          "event": "Stanford and NVIDIA researchers build a lab cluster of 16 GPU servers linked by InfiniBand and MPI. It trains neural networks with over 11 billion parameters, which shows that a GPU cluster on a low-latency interconnect can do large-scale AI training.",
-          "confidence": "medium",
+          "reached_on": "1991",
+          "event": "MIT Media Lab's Turk and Pentland reported a near-real-time computer system that located and tracked a person's head and recognised the person.",
+          "confidence": "high",
           "source": {
-            "url": "https://hgpu.org/?p=9617",
-            "title": "Deep learning with COTS HPC systems"
+            "url": "http://www.media.mit.edu/publications/eigenfaces-for-recognition-2/",
+            "title": "Eigenfaces for Recognition"
           }
         },
         {
           "level": 7,
-          "reached_on": "2020-05-19",
-          "event": "Microsoft unveils an Azure AI supercomputer with 10,000 GPUs and 285,000 CPU cores, built with and for OpenAI to train its large models.",
+          "reached_on": "1998-10",
+          "event": "Newham Council in London took its face-recognition CCTV system (Mandrake, with Visionics FaceIt) live. It linked 144 fixed and 11 mobile cameras and alerted a town-hall control room to matches with known offenders.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.microsoft.com/source/features/innovation/openai-azure-supercomputer/",
-            "title": "Microsoft announces new supercomputer, lays out vision for future AI work"
+            "url": "https://www.wsws.org/en/articles/1998/10/uk-o28.html",
+            "title": "Face recognition system introduced in London borough of Newham"
           }
         },
         {
           "level": 8,
-          "reached_on": "2020-11-02",
-          "event": "AWS puts EC2 P4d instances on sale, deployed in EC2 UltraClusters of thousands of GPUs for machine learning training.",
+          "reached_on": "2018-10",
+          "event": "Fortune reports that more than 40 Chinese municipal police forces (Public Security Bureaus) had bought surveillance systems from SenseTime. Megvii's Face++ is part of the Skynet network. NPR (April 2018) reports similar sales.",
+          "confidence": "low",
+          "source": {
+            "url": "https://fortune.com/2018/10/28/in-china-facial-recognition-tech-is-watching-you/",
+            "title": "In China, facial recognition tech is watching you"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-09",
+          "event": "Carnegie's AI Global Surveillance Index found at least 75 of 176 countries using AI for surveillance. Huawei supplies 50 countries, NEC 14, IBM 11 and Palantir 9.",
           "confidence": "high",
           "source": {
-            "url": "https://aws.amazon.com/about-aws/whats-new/2020/11/announcing-new-amazon-ec2-p4d-instances",
-            "title": "Announcing new Amazon EC2 P4d instances deployed in EC2 UltraClusters"
+            "url": "https://carnegieendowment.org/research/2019/09/the-global-expansion-of-ai-surveillance",
+            "title": "The Global Expansion of AI Surveillance"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2024,
-          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
-          "verdict": null,
+          "year": 2020,
+          "statement": "Sensetime, one of the world’s most valuable A.I. startups, is helping China build its futuristic panopticon.",
+          "verdict": "renamed",
           "about": {
-            "title": "National AI compute infrastructure (AI hypercenters)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
-        },
-        {
-          "year": 2025,
-          "statement": "Data centers play a key role in the development and training of AI language models, as they provide the massive amounts of electricity, storage, and cloud computing power needed to support their operations.",
-          "verdict": null,
-          "about": {
-            "title": "Data Center Cities",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-452"
-        },
-        {
-          "year": 2025,
-          "statement": "Google parent Alphabet, Amazon, Meta, and Microsoft are each projected to spend $70 billion to more than $100 billion on AI-related capital expenditures in 2025",
-          "verdict": null,
-          "about": {
-            "title": "Hyperscaler AI capital expenditure",
+            "title": "China’s A.I. Rules",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-004"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-063"
+        },
+        {
+          "year": 2021,
+          "statement": "China deployed facial recognition software to identify Uighurs in Western China.",
+          "verdict": "faded",
+          "about": {
+            "title": "Surveilling Vulnerable Communities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-112"
+        },
+        {
+          "year": 2023,
+          "statement": "In late 2019, China began requiring all citizens to submit to facial recognition in order to apply for new internet or mobile services, and began requiring that telecom companies deploy AI to check the identities of people registering SIM cards.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Building a Strategic Panopticon",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-360"
         },
         {
           "year": 2025,
-          "statement": "McKinsey analysis suggests that, in a midrange scenario, demand for AI-ready data center capacity will rise at an average rate of 33 percent a year between 2023 and 2030.",
+          "statement": "Countries like China, Russia, and India are heavily investing in AI-powered surveillance technologies, often exporting them or using them to consolidate control domestically.",
           "verdict": null,
           "about": {
-            "title": "AI data center capacity demand",
+            "title": "Citizen Surveillance",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-006"
-        },
-        {
-          "year": 2025,
-          "statement": "This means that about 70 percent of total demand for data center capacity will be for data centers equipped to host workloads from AI systems by 2030.",
-          "verdict": null,
-          "about": {
-            "title": "AI share of data center demand",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-007"
-        },
-        {
-          "year": 2026,
-          "statement": "US data centers running AI workloads alone are projected to consume as much electricity by 2030 as California does today.",
-          "verdict": null,
-          "about": {
-            "title": "AI data center electricity use",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2026-017"
-        },
-        {
-          "year": 2026,
-          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
-          "verdict": null,
-          "about": {
-            "title": "Hyperscale AI data centers",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-030"
         }
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "line": "Overnight stays per resident",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "netherlands-amsterdam": {
+        "from": 21.299,
+        "to": 23.755
+      },
+      "austria-vienna": {
+        "from": 9.275,
+        "to": 9.905
+      },
+      "france-paris": {
+        "from": 17.558,
+        "to": 20.304
+      },
+      "us-nyc": {
+        "from": 4.654,
+        "to": 4.438
+      },
+      "japan-tokyo": {
+        "from": 5.64,
+        "to": 7.579
+      },
+      "uae-dubai-city": {
+        "from": 9.568,
+        "to": 9.793
+      }
     }
   }
 }
