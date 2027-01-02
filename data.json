@@ -6246,134 +6246,6 @@
         }
       ]
     },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
-        "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1991",
-          "event": "Lawrence Berkeley Laboratory began monitoring high-albedo roof coatings on one house and two school bungalows in Sacramento (summers 1991 and 1992), measuring cooling energy and peak power savings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://eta-publications.lbl.gov/bibcite/export/bibtex/bibcite_reference/25693",
-            "title": "Peak power and cooling energy savings of high-albedo roofs (Energy and Buildings 25, 1997)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007",
-          "event": "The Buoyant Foundation Project's first amphibious retrofit prototype, a shotgun-style house in New Orleans, floated in a flood test with water pumped from the nearby river.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.greenmatters.com/home/2018/01/04/ML8rn/engineers-have-developed-a-system-to-make-houses-float-during-flooding",
-            "title": "Engineers Have Developed a System to Make Houses Float During Flooding"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Hybrid Urban Systems",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
     "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca": {
       "level": 7,
       "explainer": "machine-learning-weather-forecasting",
@@ -6701,6 +6573,162 @@
         }
       ]
     },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      }
+    },
+    "tech:dengue-vaccines-f305a934-146c-4103-bee1-6a5741889e3f": {
+      "level": 9,
+      "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Most dengue vaccines contain live but weakened viruses that cannot easily cause disease. The immune system responds to them and learns to recognize dengue. Because there are four types of the virus, a vaccine aims to cover all of them at once.",
+        "Vaccination lowers the risk of falling ill and of severe disease, working alongside mosquito control without replacing it. Protection is partial and differs with the virus type and with whether a person has had dengue before."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1918-01",
+          "event": "Cleland, Bradley and McDonald reported from transmission and inoculation experiments that people recently recovered from dengue appear immune to inoculation with infective blood.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.cambridge.org/core/journals/epidemiology-and-infection/article/dengue-fever-in-australia-its-history-and-clinical-course-its-experimental-transmission-by-stegomyia-fasciata-and-the-results-of-inoculation-and-other-experiments/77AF036599F3893343AC0652E543ABD8",
+            "title": "Dengue fever in Australia: its history and clinical course, its experimental transmission by Stegomyia fasciata, and the results of inoculation and other experiments"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1945-06-22",
+          "event": "Sabin and Schlesinger published that dengue virus modified by passage in mice produced immunity to dengue, the basis of a live attenuated vaccine.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.historyofmedicine.com/id/7622",
+            "title": "Production of immunity to dengue with virus modified by propagation in mice (Science 101, 1945), bibliography entry"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1963",
+          "event": "A live attenuated dengue-1 vaccine was given to 562 adolescent and adult males in Puerto Rico during a dengue-3 epidemic.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://academic.oup.com/cid/article/74/1/156/6206739",
+            "title": "Is Dengue Vaccine Protection Possible?"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1992",
+          "event": "An investigational live attenuated tetravalent dengue vaccine was given to 140 Thai children aged 4 to 15 in trials running from 1992 to 1997.",
+          "confidence": "high",
+          "source": {
+            "url": "https://europepmc.org/search?query=TITLE%3A%22three%20to%20eight%20years%20after%20vaccination%20with%20live%20attenuated%20tetravalent%20dengue%20vaccine%22",
+            "title": "Immune response and occurrence of dengue infection in Thai children three to eight years after vaccination with live attenuated tetravalent dengue vaccine"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2015-12-09",
+          "event": "Mexico's regulator COFEPRIS approved Dengvaxia for people aged 9 to 45 in endemic areas, the first licence for a dengue vaccine.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.biospace.com/sanofi-pasteur-to-launch-world-s-first-dengue-vaccine-in-mexico",
+            "title": "Sanofi Pasteur to Launch World's First Dengue Vaccine in Mexico"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01",
+          "event": "Brazil's public health system distributed 6,370,966 dengue vaccine doses between February 2024 and January 2025.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-02/dengue-um-ano-apos-inicio-da-imunizacao-procura-por-vacina-e-baixa",
+            "title": "Dengue: um ano após início da imunização, procura por vacina é baixa"
+          }
+        }
+      ]
+    },
+    "tech:multimodal-foundation-models-aaceaae5-763d-49b7-962e-144ffadcb81d": {
+      "level": 8,
+      "explainer": "multimodal-foundation-models",
+      "explainer_text": {
+        "headline": "One model maps text, images, audio and video into a shared space.",
+        "caption": "It can relate, translate and reason across formats, where a single-modality system is limited to one type of information."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Barriers, Adoption.",
+        "Multimodal foundation models learn to map each type of input into a shared representation, a common numerical space called an embedding space. Inside that space the model can relate a picture to words, translate between formats and reason across them.",
+        "The purpose is work that a system limited to one type of information struggles with, such as analyzing documents, following video, or reading code alongside its documentation. In robotics, a model that understands both language and visual scenes can turn a spoken or written instruction into physical action."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2011",
+          "event": "Ngiam et al. showed deep networks learn a shared representation across audio and video, tested by training on one modality and testing on the other.",
+          "confidence": "high",
+          "source": {
+            "url": "https://mlanthology.org/icml/2011/ngiam2011icml-multimodal",
+            "title": "Multimodal Deep Learning"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2022-04-29",
+          "event": "DeepMind reported Flamingo, which joins pretrained vision and language models and handles interleaved images, video and text.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2204.14198",
+            "title": "Flamingo: a Visual Language Model for Few-Shot Learning"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2022-12-13",
+          "event": "Google reported RT-1, a transformer taking camera images and language instructions, controlling Everyday Robots machines and evaluated in two real kitchens, one of them a harder unseen setting.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://research.google/blog/rt-1-robotics-transformer-for-real-world-control-at-scale/",
+            "title": "RT-1: Robotics Transformer for real-world control at scale"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-03-14",
+          "event": "Be My Eyes began a closed beta of its GPT-4 powered Virtual Volunteer (image understanding) with a small subset of its blind and low-vision users.",
+          "confidence": "high",
+          "source": {
+            "url": "https://techcrunch.com/2023/03/14/gpt-4s-first-app-is-a-virtual-volunteer-for-the-visually-impaired",
+            "title": "GPT-4's first app is a virtual volunteer for the visually impaired"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-09-25",
+          "event": "OpenAI made GPT-4V (image input to GPT-4) broadly available to users.",
+          "confidence": "high",
+          "source": {
+            "url": "https://openai.com/index/gpt-4v-system-card/",
+            "title": "GPT-4V(ision) System Card"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Gartner projects that by 2027, 40 percent of gen AI solutions will be multimodal, up from just 1 percent in 2023.",
+          "verdict": null,
+          "about": {
+            "title": "Multimodal generative AI",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-003"
+        }
+      ]
+    },
     "tech:electric-rail-traction-d8a85fe0-f84b-45a8-88b7-9bc02b220ec3": {
       "level": 9,
       "description": [
@@ -6792,210 +6820,111 @@
         }
       ]
     },
-    "tech:multimodal-foundation-models-aaceaae5-763d-49b7-962e-144ffadcb81d": {
-      "level": 8,
-      "explainer": "multimodal-foundation-models",
+    "tech:explainable-ai-for-administrative-decisions-8e7ba085-61ea-4283-be8e-39e8851d1f05": {
+      "level": 5,
+      "explainer": "explainable-ai-for-administrative-decisions",
       "explainer_text": {
-        "headline": "One model maps text, images, audio and video into a shared space.",
-        "caption": "It can relate, translate and reason across formats, where a single-modality system is limited to one type of information."
+        "headline": "Explainable AI shows the steps that lead from a case's facts to a government decision.",
+        "caption": "Administrators and citizens can trace how factors such as income or compliance history shaped the result, which supports review and recourse."
       },
       "description": [
-        "It works in real use.",
-        "No record yet: Barriers, Adoption.",
-        "Multimodal foundation models learn to map each type of input into a shared representation, a common numerical space called an embedding space. Inside that space the model can relate a picture to words, translate between formats and reason across them.",
-        "The purpose is work that a system limited to one type of information struggles with, such as analyzing documents, following video, or reading code alongside its documentation. In robotics, a model that understands both language and visual scenes can turn a spoken or written instruction into physical action."
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "An explainable decision system takes in facts about a case, such as income or compliance history. It returns a result with a chain of readable steps showing how each factor influenced the outcome. Those steps can be written up as an explanation document or explored on an interactive screen.",
+        "The system is meant for work such as permit reviews or benefit eligibility screening, so officials and citizens can check a decision and challenge it. Its limit is that a readable explanation may not reflect what drove the result, or the legal rules that authorize the decision."
       ],
       "history": [
         {
           "level": 3,
-          "reached_on": "2011",
-          "event": "Ngiam et al. showed deep networks learn a shared representation across audio and video, tested by training on one modality and testing on the other.",
-          "confidence": "high",
+          "reached_on": "1983",
+          "event": "Imperial College researchers implemented the British Nationality Act 1981 as a logic program (APES shell). It decides citizenship cases and explains its conclusions. It was tested on cases and was never used by a government body.",
+          "confidence": "medium",
           "source": {
-            "url": "https://mlanthology.org/icml/2011/ngiam2011icml-multimodal",
-            "title": "Multimodal Deep Learning"
+            "url": "https://publications.cohubicol.com/typology/british-nationality-act-sergot-et-al-1986/",
+            "title": "British Nationality Act (Sergot et al., 1986)"
           }
         },
         {
           "level": 4,
-          "reached_on": "2022-04-29",
-          "event": "DeepMind reported Flamingo, which joins pretrained vision and language models and handles interleaved images, video and text.",
-          "confidence": "medium",
+          "reached_on": "1995",
+          "event": "Split-Up, a hybrid rule and neural-network system for Australian family-law property division. It generates explanations from Toulmin argument structures. Earliest reference is the 1995 paper by Stranieri and Zeleznikow. The page shows no trial with real users.",
+          "confidence": "low",
           "source": {
-            "url": "https://arxiv.org/abs/2204.14198",
-            "title": "Flamingo: a Visual Language Model for Few-Shot Learning"
+            "url": "https://en.wikipedia.org/wiki/Split_Up_(expert_system)",
+            "title": "Split Up (expert system)"
           }
         },
         {
           "level": 5,
-          "reached_on": "2022-12-13",
-          "event": "Google reported RT-1, a transformer taking camera images and language instructions, controlling Everyday Robots machines and evaluated in two real kitchens, one of them a harder unseen setting.",
+          "reached_on": "2022",
+          "event": "Before its live pilot, Amsterdam ran its Smart Check welfare-application model, an Explainable Boosting Machine, on real applications from April 2021 to March 2022. Human experts re-examined the flagged cases, with no consequences for applicants.",
           "confidence": "medium",
           "source": {
-            "url": "https://research.google/blog/rt-1-robotics-transformer-for-real-world-control-at-scale/",
-            "title": "RT-1: Robotics Transformer for real-world control at scale"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2023-03-14",
-          "event": "Be My Eyes began a closed beta of its GPT-4 powered Virtual Volunteer (image understanding) with a small subset of its blind and low-vision users.",
-          "confidence": "high",
-          "source": {
-            "url": "https://techcrunch.com/2023/03/14/gpt-4s-first-app-is-a-virtual-volunteer-for-the-visually-impaired",
-            "title": "GPT-4's first app is a virtual volunteer for the visually impaired"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-09-25",
-          "event": "OpenAI made GPT-4V (image input to GPT-4) broadly available to users.",
-          "confidence": "high",
-          "source": {
-            "url": "https://openai.com/index/gpt-4v-system-card/",
-            "title": "GPT-4V(ision) System Card"
+            "url": "https://www.lighthousereports.com/methodology/amsterdam-fairness/",
+            "title": "How we investigated Amsterdam's attempt to build a 'fair' fraud detection model"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2025,
-          "statement": "Gartner projects that by 2027, 40 percent of gen AI solutions will be multimodal, up from just 1 percent in 2023.",
+          "year": 2019,
+          "statement": "Explainable AI: peak, plateau in 2-5 years",
           "verdict": null,
           "about": {
-            "title": "Multimodal generative AI",
-            "relation": "same"
+            "title": "Explainable AI",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-003"
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-018"
+        },
+        {
+          "year": 2020,
+          "statement": "Explainable AI: peak, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2020-027"
+        },
+        {
+          "year": 2023,
+          "statement": "There’s a renewed call to make AI explainable—meaning, to reveal to researchers and others how systems make their forecasts and decisions.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-286"
+        },
+        {
+          "year": 2024,
+          "statement": "Achieving full transparency into complex AI systems is difficult.",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-005"
+        },
+        {
+          "year": 2025,
+          "statement": "Explainable AI (XAI) addresses the challenge of understanding how AI systems, especially complex models like deep neural networks, reach their conclusions.",
+          "verdict": null,
+          "about": {
+            "title": "Explainable AI (XAI)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-017"
         }
       ]
     },
-    "tech:dengue-vaccines-f305a934-146c-4103-bee1-6a5741889e3f": {
-      "level": 9,
-      "description": [
-        "It is fully proven, but commercial use is at an early stage.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "Most dengue vaccines contain live but weakened viruses that cannot easily cause disease. The immune system responds to them and learns to recognize dengue. Because there are four types of the virus, a vaccine aims to cover all of them at once.",
-        "Vaccination lowers the risk of falling ill and of severe disease, working alongside mosquito control without replacing it. Protection is partial and differs with the virus type and with whether a person has had dengue before."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1918-01",
-          "event": "Cleland, Bradley and McDonald reported from transmission and inoculation experiments that people recently recovered from dengue appear immune to inoculation with infective blood.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.cambridge.org/core/journals/epidemiology-and-infection/article/dengue-fever-in-australia-its-history-and-clinical-course-its-experimental-transmission-by-stegomyia-fasciata-and-the-results-of-inoculation-and-other-experiments/77AF036599F3893343AC0652E543ABD8",
-            "title": "Dengue fever in Australia: its history and clinical course, its experimental transmission by Stegomyia fasciata, and the results of inoculation and other experiments"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1945-06-22",
-          "event": "Sabin and Schlesinger published that dengue virus modified by passage in mice produced immunity to dengue, the basis of a live attenuated vaccine.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.historyofmedicine.com/id/7622",
-            "title": "Production of immunity to dengue with virus modified by propagation in mice (Science 101, 1945), bibliography entry"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1992",
-          "event": "An investigational live attenuated tetravalent dengue vaccine was given to 140 Thai children aged 4 to 15 in trials running from 1992 to 1997.",
-          "confidence": "high",
-          "source": {
-            "url": "https://europepmc.org/search?query=TITLE%3A%22three%20to%20eight%20years%20after%20vaccination%20with%20live%20attenuated%20tetravalent%20dengue%20vaccine%22",
-            "title": "Immune response and occurrence of dengue infection in Thai children three to eight years after vaccination with live attenuated tetravalent dengue vaccine"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2015-12-09",
-          "event": "Mexico's regulator COFEPRIS approved Dengvaxia for people aged 9 to 45 in endemic areas, the first licence for a dengue vaccine.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.biospace.com/sanofi-pasteur-to-launch-world-s-first-dengue-vaccine-in-mexico",
-            "title": "Sanofi Pasteur to Launch World's First Dengue Vaccine in Mexico"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01",
-          "event": "Brazil's public health system distributed 6,370,966 dengue vaccine doses between February 2024 and January 2025.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-02/dengue-um-ano-apos-inicio-da-imunizacao-procura-por-vacina-e-baixa",
-            "title": "Dengue: um ano após início da imunização, procura por vacina é baixa"
-          }
-        }
-      ]
-    },
-    "tech:wolbachia-mosquito-biocontrol-56893fab-bb43-406a-88b2-a0af776b5d61": {
-      "level": 8,
-      "explainer": "wolbachia-mosquito-biocontrol",
+    "tech:ethical-ai-92ad05b6-f8c5-4d89-aafb-31ca8e80f656": {
+      "explainer": "ethical-ai",
       "explainer_text": {
-        "headline": "A bacterium inside the mosquito holds back dengue, and the young inherit it.",
-        "caption": "Once most local mosquitoes carry it, releases can stop."
-      },
-      "description": [
-        "It works in real use, but commercial use is at an early stage: 16,100,000 people.",
-        "No record yet: Barriers, Fiction, Dependencies.",
-        "Wolbachia lives inside insect cells and passes to the next generation through the eggs. Inside a mosquito, the bacterium blocks viruses such as dengue, Zika and chikungunya from growing. Teams release mosquitoes that carry it until the infection spreads through the local population.",
-        "This population replacement aims to curb disease without reducing mosquito numbers, and releases can stop once most local mosquitoes carry the bacterium. Because the insects do not fly far, releases have to be spaced closely across an area. Extreme heat can also weaken the infection."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1971-08",
-          "event": "Yen and Barr (UCLA) reported Rickettsia-like bacteria matching Wolbachia in Culex pipiens eggs and proposed that they cause cytoplasmic incompatibility, the effect later used to spread or suppress mosquito populations.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7518888/fullTextXML",
-            "title": null
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1998",
-          "event": "Curtis and Sinkins propose using Wolbachia cytoplasmic incompatibility to drive a non-transmitting trait into mosquito vector populations, so that a limited release replaces the vector population. It is a proposal with a model and no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cambridge.org/core/journals/parasitology/article/wolbachia-as-a-possible-means-of-driving-genes-into-populations/3FA6E41AF424D625F8E99089D9299F0F",
-            "title": "Wolbachia as a possible means of driving genes into populations"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2009",
-          "event": "Moreira et al. show that Wolbachia-carrying Aedes aegypti are much less able to support dengue and chikungunya virus infection.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.worldmosquitoprogram.org/en/learn/scientific-publications/wolbachia-symbiont-aedes-aegypti-limits-infection-dengue",
-            "title": "A Wolbachia symbiont in Aedes aegypti limits infection with Dengue, Chikungunya, and Plasmodium"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2011-01",
-          "event": "Eliminate Dengue released wMel-infected Aedes aegypti in Yorkeys Knob and Gordonvale near Cairns, the first open field release. The infection became established in both natural populations.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3128286",
-            "title": "Eliminate Dengue release protocol (PMC3128286)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2024-04",
-          "event": "Brazil's Ministry of Health adopted Wolbachia as public policy against dengue and opened a ministry-funded biofactory in Belo Horizonte on 2024-04-29, with releases planned in six more cities.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2024-04/brasil-vai-ampliar-uso-da-bacteria-wolbachia-no-combate-dengue",
-            "title": "Brasil vai ampliar uso da bactéria Wolbachia no combate à dengue"
-          }
-        }
-      ]
+        "headline": "Ethical AI audits its data, shows how it decides and keeps watching the results.",
+        "caption": "The aim is to stop bias and harmful behaviour from going unchecked."
+      }
     },
     "tech:digital-government-services-17955b34-b214-4381-8af5-76cdd3b8b72f": {
       "level": 9,
@@ -7072,6 +7001,338 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-493"
+        }
+      ]
+    },
+    "tech:ai-surveillance-systems-fdc8f206-00cb-441f-b0ec-1229caba1193": {
+      "level": 9,
+      "explainer": "ai-surveillance-systems",
+      "explainer_text": {
+        "headline": "One platform links readings from separate sensors into a single person's track.",
+        "caption": "Movement through public space can be followed from place to place, which raises serious questions about privacy and civil liberties."
+      },
+      "description": [
+        "It is fully proven, and it is in mainstream use: 42.6% of 176 independent countries worldwide.",
+        "No record yet: Cost, Dependencies.",
+        "Cameras and networked sensors in streets, transport and commercial sites feed one surveillance platform. Computer vision identifies people by features such as their face or way of walking, and tracks vehicles. The platform then links these separate readings into a track for each person and analyzes patterns of behavior.",
+        "Police, traffic managers and retailers can use the linked record to follow movement from place to place, which separate cameras and sensors do not show alone. The limit is built into the design: watching for safety means watching everyone in view, at the cost of their privacy."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1963-01",
+          "event": "Woody Bledsoe of Panoramic Research proposed a study to determine whether a machine could be built to recognise people's faces from photographs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
+            "title": "A Facial Recognition Project Report"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1973",
+          "event": "Takeo Kanade built the first fully automated face recognition system, which located facial features by computer and was tried on identifying 20 people.",
+          "confidence": "high",
+          "source": {
+            "url": "https://arxiv.org/html/2505.24247v1",
+            "title": "50 Years of Automated Face Recognition"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1991",
+          "event": "MIT Media Lab's Turk and Pentland reported a near-real-time computer system that located and tracked a person's head and recognised the person.",
+          "confidence": "high",
+          "source": {
+            "url": "http://www.media.mit.edu/publications/eigenfaces-for-recognition-2/",
+            "title": "Eigenfaces for Recognition"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1998-10",
+          "event": "Newham Council in London took its face-recognition CCTV system (Mandrake, with Visionics FaceIt) live. It linked 144 fixed and 11 mobile cameras and alerted a town-hall control room to matches with known offenders.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wsws.org/en/articles/1998/10/uk-o28.html",
+            "title": "Face recognition system introduced in London borough of Newham"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-10",
+          "event": "Fortune reports that more than 40 Chinese municipal police forces (Public Security Bureaus) had bought surveillance systems from SenseTime. Megvii's Face++ is part of the Skynet network. NPR (April 2018) reports similar sales.",
+          "confidence": "low",
+          "source": {
+            "url": "https://fortune.com/2018/10/28/in-china-facial-recognition-tech-is-watching-you/",
+            "title": "In China, facial recognition tech is watching you"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-09",
+          "event": "Carnegie's AI Global Surveillance Index found at least 75 of 176 countries using AI for surveillance. Huawei supplies 50 countries, NEC 14, IBM 11 and Palantir 9.",
+          "confidence": "high",
+          "source": {
+            "url": "https://carnegieendowment.org/research/2019/09/the-global-expansion-of-ai-surveillance",
+            "title": "The Global Expansion of AI Surveillance"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Sensetime, one of the world’s most valuable A.I. startups, is helping China build its futuristic panopticon.",
+          "verdict": "renamed",
+          "about": {
+            "title": "China’s A.I. Rules",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-063"
+        },
+        {
+          "year": 2021,
+          "statement": "China deployed facial recognition software to identify Uighurs in Western China.",
+          "verdict": "faded",
+          "about": {
+            "title": "Surveilling Vulnerable Communities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-112"
+        },
+        {
+          "year": 2023,
+          "statement": "In late 2019, China began requiring all citizens to submit to facial recognition in order to apply for new internet or mobile services, and began requiring that telecom companies deploy AI to check the identities of people registering SIM cards.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Building a Strategic Panopticon",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-360"
+        },
+        {
+          "year": 2025,
+          "statement": "Countries like China, Russia, and India are heavily investing in AI-powered surveillance technologies, often exporting them or using them to consolidate control domestically.",
+          "verdict": null,
+          "about": {
+            "title": "Citizen Surveillance",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-030"
+        }
+      ]
+    },
+    "tech:wolbachia-mosquito-biocontrol-56893fab-bb43-406a-88b2-a0af776b5d61": {
+      "level": 8,
+      "explainer": "wolbachia-mosquito-biocontrol",
+      "explainer_text": {
+        "headline": "A bacterium inside the mosquito holds back dengue, and the young inherit it.",
+        "caption": "Once most local mosquitoes carry it, releases can stop."
+      },
+      "description": [
+        "It works in real use, but commercial use is at an early stage: 16,100,000 people.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "Wolbachia lives inside insect cells and passes to the next generation through the eggs. Inside a mosquito, the bacterium blocks viruses such as dengue, Zika and chikungunya from growing. Teams release mosquitoes that carry it until the infection spreads through the local population.",
+        "This population replacement aims to curb disease without reducing mosquito numbers, and releases can stop once most local mosquitoes carry the bacterium. Because the insects do not fly far, releases have to be spaced closely across an area. Extreme heat can also weaken the infection."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1971-08",
+          "event": "Yen and Barr (UCLA) reported Rickettsia-like bacteria matching Wolbachia in Culex pipiens eggs and proposed that they cause cytoplasmic incompatibility, the effect later used to spread or suppress mosquito populations.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7518888/fullTextXML",
+            "title": null
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1998",
+          "event": "Curtis and Sinkins propose using Wolbachia cytoplasmic incompatibility to drive a non-transmitting trait into mosquito vector populations, so that a limited release replaces the vector population. It is a proposal with a model and no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cambridge.org/core/journals/parasitology/article/wolbachia-as-a-possible-means-of-driving-genes-into-populations/3FA6E41AF424D625F8E99089D9299F0F",
+            "title": "Wolbachia as a possible means of driving genes into populations"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2009",
+          "event": "Moreira et al. show that Wolbachia-carrying Aedes aegypti are much less able to support dengue and chikungunya virus infection.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.worldmosquitoprogram.org/en/learn/scientific-publications/wolbachia-symbiont-aedes-aegypti-limits-infection-dengue",
+            "title": "A Wolbachia symbiont in Aedes aegypti limits infection with Dengue, Chikungunya, and Plasmodium"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2011-01",
+          "event": "Eliminate Dengue released wMel-infected Aedes aegypti in Yorkeys Knob and Gordonvale near Cairns, the first open field release. The infection became established in both natural populations.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3128286",
+            "title": "Eliminate Dengue release protocol (PMC3128286)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-04",
+          "event": "Brazil's Ministry of Health adopted Wolbachia as public policy against dengue and opened a ministry-funded biofactory in Belo Horizonte on 2024-04-29, with releases planned in six more cities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2024-04/brasil-vai-ampliar-uso-da-bacteria-wolbachia-no-combate-dengue",
+            "title": "Brasil vai ampliar uso da bactéria Wolbachia no combate à dengue"
+          }
+        }
+      ]
+    },
+    "tech:generative-ai-6f6ecb5b-1de3-4f93-9c1a-01fc7a6e6a17": {
+      "level": 8,
+      "explainer": "generative-ai",
+      "explainer_text": {
+        "headline": "Generative AI creates new urban designs from trained data and set limits, not just patterns.",
+        "caption": "Planners can compare design choices before they decide, and human experts still have to interpret the output."
+      },
+      "description": [
+        "It works in real use, and it is in mainstream use in the United States: 41% of U.S. workforce.",
+        "No record yet: Barriers.",
+        "A generative model is trained on very large collections of data, often gathered from the web. The main designs are transformers, which build output piece by piece from what came before, and diffusion models. Given a prompt or a set of constraints, the trained model synthesizes new content. Some systems first retrieve relevant documents to ground the answer.",
+        "Such models draft documents, write software, produce media and propose designs, while discriminative models only classify or score what they are given. Their output follows learned statistical patterns, so it can be factually wrong and needs a person to check and interpret it."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1913-01-23",
+          "event": "Andrey Markov presented a statistical analysis of the letters in Pushkin's Eugene Onegin, showing that a letter's type depends on the letters before it, the principle behind statistical models of text.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.wolfram.com/2013/02/04/centennial-of-markov-chains",
+            "title": "Centennial of Markov Chains"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1948",
+          "event": "Shannon generated English-like text by sampling from letter and word statistics taken from English text, as an experiment in a published paper.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.futilitycloset.com/2014/12/12/english-by-degrees/",
+            "title": "English by Degrees"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2006",
+          "event": "Hinton, Osindero and Teh showed that a trained deep belief network is a generative model of handwritten digit images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cwa.mdx.ac.uk/cst3170/lect15DeepNets/thePaper.html",
+            "title": "A fast learning algorithm for deep belief nets (course copy)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015",
+          "event": "Google tested Smart Reply, a neural network that generates email replies, with its own staff at work before public release, and changed it on their feedback.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.google/products/gmail/computer-respond-to-this-email/",
+            "title": "Computer, respond to this email: Introducing Smart Reply in Inbox by Gmail"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-01",
+          "event": "Jukedeck, which used neural networks to compose music, was selling licences and copyrights for tracks its algorithm had created.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://thenextweb.com/news/how-creative-ai-can-change-the-future-of-music-for-everyone",
+            "title": "How 'creative AI' can change the future of music for everyone"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Generative AI: innovation trigger, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2020-015"
+        },
+        {
+          "year": 2021,
+          "statement": "Generative AI: innovation trigger, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2021-019"
+        },
+        {
+          "year": 2022,
+          "statement": "Generative Design AI: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Generative Design AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "Regardless of whether it possesses intelligence in the philosophical sense, it does in a practical sense, creating the opportunity for huge productivity and efficiency gains in enterprise settings.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2024-002"
+        },
+        {
+          "year": 2023,
+          "statement": "Generative AI: peak, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-023"
+        },
+        {
+          "year": 2023,
+          "statement": "Generative AI marks a tipping point for AI.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-004"
+        },
+        {
+          "year": 2024,
+          "statement": "Generative AI: peak, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-025"
+        },
+        {
+          "year": 2024,
+          "statement": "Generative AI (gen AI) has been making significant strides, pushing the boundaries of machine capabilities.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2024-001"
         }
       ]
     },
@@ -7212,382 +7473,10 @@
           "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
         }
       ]
-    },
-    "tech:explainable-ai-for-administrative-decisions-8e7ba085-61ea-4283-be8e-39e8851d1f05": {
-      "level": 5,
-      "explainer": "explainable-ai-for-administrative-decisions",
-      "explainer_text": {
-        "headline": "Explainable AI shows the steps that lead from a case's facts to a government decision.",
-        "caption": "Administrators and citizens can trace how factors such as income or compliance history shaped the result, which supports review and recourse."
-      },
-      "description": [
-        "It works in realistic test conditions, and commercial use is at an early stage.",
-        "Too early: Cost, Rules.",
-        "No record yet: Barriers, Fiction, Dependencies.",
-        "An explainable decision system takes in facts about a case, such as income or compliance history. It returns a result with a chain of readable steps showing how each factor influenced the outcome. Those steps can be written up as an explanation document or explored on an interactive screen.",
-        "The system is meant for work such as permit reviews or benefit eligibility screening, so officials and citizens can check a decision and challenge it. Its limit is that a readable explanation may not reflect what drove the result, or the legal rules that authorize the decision."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1983",
-          "event": "Imperial College researchers implemented the British Nationality Act 1981 as a logic program (APES shell). It decides citizenship cases and explains its conclusions. It was tested on cases and was never used by a government body.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://publications.cohubicol.com/typology/british-nationality-act-sergot-et-al-1986/",
-            "title": "British Nationality Act (Sergot et al., 1986)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "Split-Up, a hybrid rule and neural-network system for Australian family-law property division. It generates explanations from Toulmin argument structures. Earliest reference is the 1995 paper by Stranieri and Zeleznikow. The page shows no trial with real users.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Split_Up_(expert_system)",
-            "title": "Split Up (expert system)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2022",
-          "event": "Before its live pilot, Amsterdam ran its Smart Check welfare-application model, an Explainable Boosting Machine, on real applications from April 2021 to March 2022. Human experts re-examined the flagged cases, with no consequences for applicants.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.lighthousereports.com/methodology/amsterdam-fairness/",
-            "title": "How we investigated Amsterdam's attempt to build a 'fair' fraud detection model"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Explainable AI: peak, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-018"
-        },
-        {
-          "year": 2020,
-          "statement": "Explainable AI: peak, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2020-027"
-        },
-        {
-          "year": 2023,
-          "statement": "There’s a renewed call to make AI explainable—meaning, to reveal to researchers and others how systems make their forecasts and decisions.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-286"
-        },
-        {
-          "year": 2024,
-          "statement": "Achieving full transparency into complex AI systems is difficult.",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-005"
-        },
-        {
-          "year": 2025,
-          "statement": "Explainable AI (XAI) addresses the challenge of understanding how AI systems, especially complex models like deep neural networks, reach their conclusions.",
-          "verdict": null,
-          "about": {
-            "title": "Explainable AI (XAI)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-017"
-        }
-      ]
-    },
-    "tech:generative-ai-6f6ecb5b-1de3-4f93-9c1a-01fc7a6e6a17": {
-      "level": 8,
-      "explainer": "generative-ai",
-      "explainer_text": {
-        "headline": "Generative AI creates new urban designs from trained data and set limits, not just patterns.",
-        "caption": "Planners can compare design choices before they decide, and human experts still have to interpret the output."
-      },
-      "description": [
-        "It works in real use, and it is in mainstream use in the United States: 41% of U.S. workforce.",
-        "No record yet: Barriers.",
-        "A generative model is trained on very large collections of data, often gathered from the web. The main designs are transformers, which build output piece by piece from what came before, and diffusion models. Given a prompt or a set of constraints, the trained model synthesizes new content. Some systems first retrieve relevant documents to ground the answer.",
-        "Such models draft documents, write software, produce media and propose designs, while discriminative models only classify or score what they are given. Their output follows learned statistical patterns, so it can be factually wrong and needs a person to check and interpret it."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1913-01-23",
-          "event": "Andrey Markov presented a statistical analysis of the letters in Pushkin's Eugene Onegin, showing that a letter's type depends on the letters before it, the principle behind statistical models of text.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.wolfram.com/2013/02/04/centennial-of-markov-chains",
-            "title": "Centennial of Markov Chains"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1948",
-          "event": "Shannon generated English-like text by sampling from letter and word statistics taken from English text, as an experiment in a published paper.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.futilitycloset.com/2014/12/12/english-by-degrees/",
-            "title": "English by Degrees"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2006",
-          "event": "Hinton, Osindero and Teh showed that a trained deep belief network is a generative model of handwritten digit images.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cwa.mdx.ac.uk/cst3170/lect15DeepNets/thePaper.html",
-            "title": "A fast learning algorithm for deep belief nets (course copy)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2015",
-          "event": "Google tested Smart Reply, a neural network that generates email replies, with its own staff at work before public release, and changed it on their feedback.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.google/products/gmail/computer-respond-to-this-email/",
-            "title": "Computer, respond to this email: Introducing Smart Reply in Inbox by Gmail"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2020-09-22",
-          "event": "OpenAI agreed to license GPT-3 to Microsoft for its products and services, a commercial contract for a generative model. OpenAI also announced GPT-3 API pricing from October 2020.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://openai.com/blog/openai-licenses-gpt-3-technology-to-microsoft/",
-            "title": "OpenAI licenses GPT-3 technology to Microsoft"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Generative AI: innovation trigger, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2020-015"
-        },
-        {
-          "year": 2021,
-          "statement": "Generative AI: innovation trigger, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2021-019"
-        },
-        {
-          "year": 2022,
-          "statement": "Generative Design AI: innovation trigger, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Generative Design AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2022-003"
-        },
-        {
-          "year": 2023,
-          "statement": "Regardless of whether it possesses intelligence in the philosophical sense, it does in a practical sense, creating the opportunity for huge productivity and efficiency gains in enterprise settings.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2024-002"
-        },
-        {
-          "year": 2023,
-          "statement": "Generative AI: peak, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-023"
-        },
-        {
-          "year": 2023,
-          "statement": "Generative AI marks a tipping point for AI.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-004"
-        },
-        {
-          "year": 2024,
-          "statement": "Generative AI: peak, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-025"
-        },
-        {
-          "year": 2024,
-          "statement": "Generative AI (gen AI) has been making significant strides, pushing the boundaries of machine capabilities.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2024-001"
-        }
-      ]
-    },
-    "tech:ethical-ai-92ad05b6-f8c5-4d89-aafb-31ca8e80f656": {
-      "explainer": "ethical-ai",
-      "explainer_text": {
-        "headline": "Ethical AI audits its data, shows how it decides and keeps watching the results.",
-        "caption": "The aim is to stop bias and harmful behaviour from going unchecked."
-      }
-    },
-    "tech:ai-surveillance-systems-fdc8f206-00cb-441f-b0ec-1229caba1193": {
-      "level": 9,
-      "explainer": "ai-surveillance-systems",
-      "explainer_text": {
-        "headline": "One platform links readings from separate sensors into a single person's track.",
-        "caption": "Movement through public space can be followed from place to place, which raises serious questions about privacy and civil liberties."
-      },
-      "description": [
-        "It is fully proven, and it is in mainstream use: 42.6% of 176 independent countries worldwide.",
-        "No record yet: Cost, Dependencies.",
-        "Cameras and networked sensors in streets, transport and commercial sites feed one surveillance platform. Computer vision identifies people by features such as their face or way of walking, and tracks vehicles. The platform then links these separate readings into a track for each person and analyzes patterns of behavior.",
-        "Police, traffic managers and retailers can use the linked record to follow movement from place to place, which separate cameras and sensors do not show alone. The limit is built into the design: watching for safety means watching everyone in view, at the cost of their privacy."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1963-01",
-          "event": "Woody Bledsoe of Panoramic Research proposed a study to determine whether a machine could be built to recognise people's faces from photographs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
-            "title": "A Facial Recognition Project Report"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1973",
-          "event": "Takeo Kanade built the first fully automated face recognition system, which located facial features by computer and was tried on identifying 20 people.",
-          "confidence": "high",
-          "source": {
-            "url": "https://arxiv.org/html/2505.24247v1",
-            "title": "50 Years of Automated Face Recognition"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1991",
-          "event": "MIT Media Lab's Turk and Pentland reported a near-real-time computer system that located and tracked a person's head and recognised the person.",
-          "confidence": "high",
-          "source": {
-            "url": "http://www.media.mit.edu/publications/eigenfaces-for-recognition-2/",
-            "title": "Eigenfaces for Recognition"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1998-10",
-          "event": "Newham Council in London took its face-recognition CCTV system (Mandrake, with Visionics FaceIt) live. It linked 144 fixed and 11 mobile cameras and alerted a town-hall control room to matches with known offenders.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.wsws.org/en/articles/1998/10/uk-o28.html",
-            "title": "Face recognition system introduced in London borough of Newham"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-10",
-          "event": "Fortune reports that more than 40 Chinese municipal police forces (Public Security Bureaus) had bought surveillance systems from SenseTime. Megvii's Face++ is part of the Skynet network. NPR (April 2018) reports similar sales.",
-          "confidence": "low",
-          "source": {
-            "url": "https://fortune.com/2018/10/28/in-china-facial-recognition-tech-is-watching-you/",
-            "title": "In China, facial recognition tech is watching you"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2019-09",
-          "event": "Carnegie's AI Global Surveillance Index found at least 75 of 176 countries using AI for surveillance. Huawei supplies 50 countries, NEC 14, IBM 11 and Palantir 9.",
-          "confidence": "high",
-          "source": {
-            "url": "https://carnegieendowment.org/research/2019/09/the-global-expansion-of-ai-surveillance",
-            "title": "The Global Expansion of AI Surveillance"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Sensetime, one of the world’s most valuable A.I. startups, is helping China build its futuristic panopticon.",
-          "verdict": "renamed",
-          "about": {
-            "title": "China’s A.I. Rules",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-063"
-        },
-        {
-          "year": 2021,
-          "statement": "China deployed facial recognition software to identify Uighurs in Western China.",
-          "verdict": "faded",
-          "about": {
-            "title": "Surveilling Vulnerable Communities",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-112"
-        },
-        {
-          "year": 2023,
-          "statement": "In late 2019, China began requiring all citizens to submit to facial recognition in order to apply for new internet or mobile services, and began requiring that telecom companies deploy AI to check the identities of people registering SIM cards.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Building a Strategic Panopticon",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-360"
-        },
-        {
-          "year": 2025,
-          "statement": "Countries like China, Russia, and India are heavily investing in AI-powered surveillance technologies, often exporting them or using them to consolidate control domestically.",
-          "verdict": null,
-          "about": {
-            "title": "Citizen Surveillance",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-030"
-        }
-      ]
     }
   },
   "compare_finding": {
-    "text": "Vienna, Paris and Tokyo have more overnight stays and fewer new homes per resident than in 2019.",
+    "text": "New York has 4.6% fewer overnight stays per resident than in 2019, Tokyo 34% more.",
     "line": "Overnight stays per resident",
     "since": 2019,
     "share": false,
